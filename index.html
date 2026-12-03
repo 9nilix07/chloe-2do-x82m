@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chloe's 2do</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
+<style>
+:root{
+  --bg:#F7F3EC; --card:#FFFDF9; --ink:#4A4540; --ink2:#8A8278;
+  --sage:#A9BCA4; --sage-bg:#EEF3EC; --sage-dk:#6F8A6A;
+  --blue:#A8B8C8; --blue-bg:#EEF2F6; --blue-dk:#64798E;
+  --rose:#D4AFAF; --rose-bg:#F8EFEF; --rose-dk:#A87878;
+  --line:#E8E0D4; --shadow:0 1px 4px rgba(90,80,70,.07);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif;min-height:100vh}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 18px 60px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:20px}
+h1{font-size:26px;font-weight:700;letter-spacing:.5px}
+h1 .accent{color:var(--rose-dk)}
+.datenav{display:flex;align-items:center;gap:8px;margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;box-shadow:var(--shadow)}
+.datenav button{border:none;background:none;font-size:16px;cursor:pointer;color:var(--ink2);padding:2px 8px;border-radius:50%}
+.datenav button:hover{background:var(--sage-bg);color:var(--sage-dk)}
+.datenav .dt{font-size:14px;font-weight:600;min-width:150px;text-align:center}
+.todaybtn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer;color:var(--ink2);box-shadow:var(--shadow)}
+.todaybtn:hover{color:var(--sage-dk);border-color:var(--sage)}
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);margin-bottom:22px}
+.searchbar input{flex:1;border:none;outline:none;font-size:15px;background:transparent;color:var(--ink)}
+.searchbar input::placeholder{color:#B9B0A2}
+.searchhint{font-size:12px;color:var(--ink2);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+.col{border-radius:18px;padding:16px 14px;box-shadow:var(--shadow)}
+.col h2{font-size:15px;font-weight:700;margin:2px 4px 12px;display:flex;align-items:center;gap:8px}
+.col h2 .count{font-size:11px;font-weight:600;background:rgba(255,255,255,.75);border-radius:999px;padding:2px 9px}
+.col.dex{background:var(--sage-bg)} .col.dex h2{color:var(--sage-dk)}
+.col.muzim{background:var(--blue-bg)} .col.muzim h2{color:var(--blue-dk)}
+.col.moonlex{background:var(--rose-bg)} .col.moonlex h2{color:var(--rose-dk)}
+.item{display:flex;align-items:flex-start;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:grab;transition:opacity .15s, transform .1s}
+.item.hot{border-color:#E3B49A;background:#FDF6F0}
+.item.dragging{opacity:.4}
+.item.dropover{border-color:var(--blue);transform:scale(1.01)}
+.item .cb{flex:none;width:19px;height:19px;margin-top:1px;border:2px solid #C9BFB2;border-radius:6px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;transition:all .15s;background:#fff}
+.item .cb:hover{border-color:var(--sage-dk)}
+.item.done .cb{background:var(--sage);border-color:var(--sage)}
+.item .txt{flex:1;font-size:14px;line-height:1.55;word-break:break-word}
+.item.done .txt{text-decoration:line-through;color:#B4AB9E}
+.item .del{flex:none;border:none;background:none;color:#CFC6B8;font-size:15px;cursor:pointer;padding:0 2px;visibility:hidden}
+.item:hover .del{visibility:visible}
+.item .del:hover{color:var(--rose-dk)}
+.addbox{display:flex;gap:8px;margin-top:4px}
+.addbox input{flex:1;border:1px dashed #D8CFC0;background:transparent;border-radius:10px;padding:8px 11px;font-size:13px;outline:none;color:var(--ink)}
+.addbox input:focus{border-style:solid;border-color:var(--sage)}
+.addbox button{border:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 13px;font-size:13px;cursor:pointer;color:var(--ink2)}
+.addbox button:hover{color:var(--sage-dk)}
+.item.sub{margin-left:26px;background:transparent;border-style:dashed;cursor:default}
+.item.sub .txt{font-size:12.5px;color:#9A9184}
+.empty{font-size:12.5px;color:#B9B0A2;padding:8px 4px 12px;font-style:italic}
+.results{display:none}
+.results.show{display:block}
+.resday{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.resday .d{font-size:13px;font-weight:700;color:var(--ink2);margin-bottom:8px}
+.resitem{display:flex;gap:8px;align-items:baseline;padding:5px 0;font-size:14px;line-height:1.5}
+.resitem .tag{flex:none;font-size:11px;font-weight:600;border-radius:6px;padding:1px 8px}
+.tag.dex{background:var(--sage-bg);color:var(--sage-dk)}
+.tag.muzim{background:var(--blue-bg);color:var(--blue-dk)}
+.tag.moonlex{background:var(--rose-bg);color:var(--rose-dk)}
+.resitem.done .t{text-decoration:line-through;color:#B4AB9E}
+mark{background:#F3E3B3;border-radius:3px;padding:0 1px}
+footer{margin-top:34px;text-align:center;font-size:12px;color:#B9B0A2}
+.noresult{padding:30px;text-align:center;color:var(--ink2);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Chloe's <span class="accent">2do</span></h1>
+    <div class="datenav">
+      <button id="prevD" title="前一天">‹</button>
+      <div class="dt" id="dtLabel"></div>
+      <button id="nextD" title="后一天">›</button>
+    </div>
+    <button class="todaybtn" id="todayBtn">回到今天</button>
+  </header>
+  <div class="searchbar">
+    <span>🔍</span>
+    <input id="q" placeholder="搜索全部日期的 todo（支持模糊搜，比如输博主名）">
+    <span class="searchhint">清空搜索返回当天视图</span>
+  </div>
+
+  <div class="cols" id="board"></div>
+  <div class="results" id="results"></div>
+
+  <footer>勾选与编辑保存在本浏览器 · 🔴 为紧急置顶 · 每天早上 9:30 由哈基米读邮件更新当天 todo</footer>
+</div>
+<script>
+const SECTIONS = [
+  {key:"dex",    label:"Vocci"},
+  {key:"muzim",  label:"Muzim"},
+  {key:"other",  label:"其他"}
+];
+const LSKEY = "chloe2do.v1";
+const AVERSION = 1;
+const SEED = {
+ "2026-12-03": {
+  "dex": [
+   "🔴 Tausif Hussain（HT Media / Amber）：对方 confused——已同意 $3500 却又被重复联系，还提到有其他 agency 在对接——今天必须回，先稳住、内部对齐口径再报价",
+   "🔴 报价评估 ×7（待你定口径）",
+   "⏳ ItsDesmond｜dedicated 报 $6,000（Ori）",
+   "⏳ IoT Forge｜CES 确认出席（1/6–9 Vegas）｜dedicated $3,200 / integration $1,600 含 3 个月投放权｜还要回两个问题：booth 拍 or 寄样、有无品类排他",
+   "⏳ Daniel | Tech & Data（techunboxingreviews）｜dedicated $1,900 / Short $750",
+   "⏳ Nikias Molina｜嫌 $4,000 低，给了两个替代：视频后段位置 or CES 现场短视频",
+   "⏳ Katarina Mogus（CAA Rachel）｜问预算",
+   "⏳ Will Hall｜12 月底可做 60-90s integration",
+   "⏳ Tech Dad｜1 月有档期，问预算（频道 70K 粉、均播 40K）",
+   "imanelachis：脚本已按建议更新，但样品戒指还没收到——催发货 + 回她预计到达时间",
+   "cyber_sasha_：发来 analytics 截图——评估是否推进",
+   "jerw.in：Cecilia 已发合同——跟踪签回",
+   "Astral Tech（Ariel 转来）：Looki 圣诞 campaign + 问 TA Tech Tips / Astral Tech 是否去 CES——接手跟进",
+   "Tech Talk With Jeremy：接受条款，问项目时间线——回复",
+   "Josh Fenn：明确拒绝（格式+价格不合适）——标记存档",
+   "Naseem Speach：回复有兴趣——推进下一步",
+   "NewMan DIY：发来已有视频链接——看片评估",
+   "ACM Taylor Donohue：等其他博主的更新——保持联系",
+   "其余新回复逐个读：Daniel Romero / Gadget Evolution / AI Future / NoodleNick / NFT TIGERS / thelizjune / Tochi Buildz / GRAVITY×UPSIDE DOWN / heyitslexcarman / cross.novia / Spencer Scott Pugh / HelloVSTV / This is Tech Today / asherintech / blackjacktek / TechMagnet / Anson Alexander"
+  ],
+  "muzim": [
+   "🔴 Michael Tobin V3 脚本已到（Ori，称已按 V2 反馈改完）——审核",
+   "lukemiani：Shane 回复（视频线）——细读跟进",
+   "TechlnBlack：新邮件带 7.4MB 附件（已读区）——确认是否新素材"
+  ],
+  "other": [
+   "3 封 Google 安全提醒（开两步验证触发）——无需处理"
+  ]
+ }
+};
+const UPDATES = {};
+const ARCHIVE = {};
+
+function todayStr(d){ d=d||new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function weekday(s){ return "周"+"日一二三四五六"[new Date(s+"T00:00:00").getDay()]; }
+function save(st){ localStorage.setItem(LSKEY, JSON.stringify(st)); }
+function blankDay(){ return {dex:[],muzim:[],moonlex:[],other:[]}; }
+function mkItems(arr, pfx){ let n=0; return (arr||[]).map(t=>({id:pfx+(n++), text:t, done:false})); }
+function mergeDay(dayObj, secs, pfx){
+  for(const k of ["dex","muzim","moonlex","other"]){
+    if(!dayObj[k]) dayObj[k]=[];
+    for(const t of (secs[k]||[])){
+      if(!dayObj[k].some(i=>i.text===t)) dayObj[k].push({id:pfx+Math.random().toString(36).slice(2,8), text:t, done:false, arc:true});
+    }
+  }
+}
+function load(){
+  let st;
+  try{ st = JSON.parse(localStorage.getItem(LSKEY)); }catch(e){ st=null; }
+  if(!st || !st.days){
+    st = {days:{}};
+    for(const [date, secs] of Object.entries(SEED)){
+      st.days[date] = {};
+      let n=0;
+      for(const k of ["dex","muzim","moonlex"]) st.days[date][k] = mkItems(secs[k], "seed"+(n++));
+    }
+    st.archv = 0;
+  }
+  // 旧版 urgent 分区迁移
+  for(const date of Object.keys(st.days)){
+    const day = st.days[date];
+    if(Array.isArray(day.urgent)){
+      day.muzim = day.muzim || [];
+      const hot = day.urgent.map(i=>({...i, text: i.text.startsWith("🔴")? i.text : "🔴 "+i.text}));
+      day.muzim = hot.concat(day.muzim);
+      delete day.urgent;
+    }
+  }
+  // 存档合并（幂等：按文本去重）
+  if(st.archv !== AVERSION){
+    const merged = {};
+    for(const [date, secs] of Object.entries(ARCHIVE)) merged[date] = secs;
+    for(const [date, secs] of Object.entries(SEED)) merged[date] = secs;
+    for(const [date, secs] of Object.entries(merged)){
+      if(!st.days[date]) st.days[date] = blankDay();
+      mergeDay(st.days[date], secs, "arc");
+    }
+    st.archv = AVERSION;
+  }
+  // 完成状态与等待备注（只前进不后退）
+  for(const [date, ups] of Object.entries(UPDATES)){
+    if(!st.days[date]) st.days[date] = blankDay();
+    for(const u of ups){
+      let target = null, tSec = null;
+      for(const k of ["dex","muzim","moonlex","other"]){
+        const arr = st.days[date][k]||[];
+        const hit = arr.find(i=>u.match && i.text.includes(u.match));
+        if(hit){ target=hit; tSec=k; break; }
+      }
+      if(u.add){
+        for(const k of ["dex","muzim","moonlex","other"]){
+          const arr = st.days[date][k]||[];
+          if(arr.some(i=>i.text===u.add)) { target = target || arr.find(i=>i.text===u.add); tSec = tSec||k; }
+        }
+        if(!target || target.text!==u.add){
+          (st.days[date].dex = st.days[date].dex||[]).push({id:"upd"+Math.random().toString(36).slice(2,8), text:u.add, done:!!u.done, arc:true});
+          if(!target) { target = st.days[date].dex[st.days[date].dex.length-1]; tSec="dex"; }
+        }
+      }
+      if(target && u.done) target.done = true;
+      if(u.note && target){
+        const arr = st.days[date][tSec]||[];
+        if(!arr.some(i=>i.text===u.note)){
+          const idx = arr.indexOf(target);
+          arr.splice(idx<0?arr.length:idx+1, 0, {id:"upd"+Math.random().toString(36).slice(2,8), text:u.note, done:false, arc:true});
+        }
+      }
+    }
+  }
+  save(st);
+  return st;
+}
+let state = load();
+let curDate = todayStr();
+let uidc = 0;
+function uid(){ return "u"+Date.now().toString(36)+(uidc++); }
+function dayItems(date, key){
+  if(!state.days[date]) state.days[date]=blankDay();
+  if(!state.days[date][key]) state.days[date][key]=[];
+  return state.days[date][key];
+}
+function visibleSections(date){
+  return SECTIONS.filter(s=> s.key!=="other" || dayItems(date,"other").length>0);
+}
+
+function render(){
+  document.getElementById("dtLabel").textContent =
+    (parseInt(curDate.slice(5,7)))+"月"+parseInt(curDate.slice(8,10))+"日 "+weekday(curDate);
+  const board = document.getElementById("board");
+  board.innerHTML = "";
+  for(const sec of visibleSections(curDate)){
+    const items = dayItems(curDate, sec.key);
+    const undone = items.filter(i=>!i.done).length;
+    const col = document.createElement("div");
+    col.className = "col "+(sec.key==="other"?"moonlex":sec.key);
+    col.innerHTML = `<h2>${sec.label}<span class="count">${undone} 待办</span></h2>`;
+    const list = document.createElement("div");
+    list.dataset.sec = sec.key;
+    if(items.length===0){
+      const e = document.createElement("div");
+      e.className="empty"; e.textContent = curDate===todayStr() ? "暂无，下面可添加" : "这一天没有记录";
+      list.appendChild(e);
+    }
+    for(const it of items){
+      list.appendChild(renderItem(it, sec.key));
+    }
+    col.appendChild(list);
+    const add = document.createElement("div");
+    add.className = "addbox";
+    add.innerHTML = `<input placeholder="添加一条…（开头加 🔴 可标紧急）" data-sec="${sec.key}"><button data-sec="${sec.key}">＋</button>`;
+    add.querySelector("button").onclick = ()=>addItem(sec.key, add.querySelector("input"));
+    add.querySelector("input").addEventListener("keydown", e=>{ if(e.key==="Enter") addItem(sec.key, e.target); });
+    col.appendChild(add);
+    board.appendChild(col);
+  }
+  bindDnD();
+}
+function renderItem(it, sec){
+  const el = document.createElement("div");
+  el.className = "item"+(it.done?" done":"")+(it.text.startsWith("🔴")?" hot":"")+(it.text.startsWith("⏳")?" sub":"");
+  el.draggable = true;
+  el.dataset.id = it.id; el.dataset.sec = sec;
+  const cb = document.createElement("div");
+  cb.className="cb"; cb.textContent = it.done ? "✓" : "";
+  cb.onclick = ()=>{ it.done=!it.done; save(state); render(); };
+  const txt = document.createElement("div");
+  txt.className="txt"; txt.textContent = it.text;
+  txt.ondblclick = ()=>{
+    const nv = prompt("编辑这条 todo：", it.text);
+    if(nv!==null && nv.trim()){ it.text = nv.trim(); save(state); render(); }
+  };
+  const sub = document.createElement("button");
+  sub.className="del"; sub.textContent="↳"; sub.title="添加子备注";
+  sub.onclick = ()=>{
+    let nv = prompt("子备注内容（自动加 ⏳ 前缀）：");
+    if(nv!==null && nv.trim()){
+      nv = nv.trim();
+      if(!nv.startsWith("⏳")) nv = "⏳ "+nv;
+      const arr = dayItems(curDate, sec);
+      const i = arr.findIndex(x=>x.id===it.id);
+      arr.splice(i<0?arr.length:i+1, 0, {id:uid(), text:nv, done:false});
+      save(state); render();
+    }
+  };
+  const del = document.createElement("button");
+  del.className="del"; del.textContent="×"; del.title="删除";
+  del.onclick = ()=>{
+    const arr = dayItems(curDate, sec);
+    const i = arr.findIndex(x=>x.id===it.id);
+    if(i>-1){ arr.splice(i,1); save(state); render(); }
+  };
+  el.append(cb, txt, sub, del);
+  return el;
+}
+function addItem(sec, input){
+  const v = input.value.trim();
+  if(!v) return;
+  dayItems(curDate, sec).push({id:uid(), text:v, done:false});
+  input.value=""; save(state); render();
+}
+let dragCtx = null;
+function bindDnD(){
+  document.querySelectorAll(".item").forEach(el=>{
+    el.addEventListener("dragstart", ()=>{ dragCtx={id:el.dataset.id, sec:el.dataset.sec}; el.classList.add("dragging"); });
+    el.addEventListener("dragend", ()=>{ el.classList.remove("dragging"); document.querySelectorAll(".dropover").forEach(x=>x.classList.remove("dropover")); });
+    el.addEventListener("dragover", e=>{ e.preventDefault(); el.classList.add("dropover"); });
+    el.addEventListener("dragleave", ()=>el.classList.remove("dropover"));
+    el.addEventListener("drop", e=>{
+      e.preventDefault(); el.classList.remove("dropover");
+      if(!dragCtx) return;
+      const fromArr = dayItems(curDate, dragCtx.sec);
+      const fi = fromArr.findIndex(x=>x.id===dragCtx.id);
+      if(fi<0) return;
+      // 母项连同其后连续的 ⏳ 子备注作为一整组移动
+      let groupLen = 1;
+      if(!fromArr[fi].text.startsWith("⏳")){
+        while(fi+groupLen<fromArr.length && fromArr[fi+groupLen].text.startsWith("⏳")) groupLen++;
+      }
+      const group = fromArr.splice(fi, groupLen);
+      const toSec = el.dataset.sec;
+      const toArr = dayItems(curDate, toSec);
+      let ti = toArr.findIndex(x=>x.id===el.dataset.id);
+      if(ti<0) ti = toArr.length;
+      toArr.splice(ti, 0, ...group);
+      save(state); render();
+    });
+  });
+}
+function fuzzy(q, t){
+  q=q.toLowerCase(); t=t.toLowerCase();
+  if(t.includes(q)) return true;
+  let i=0;
+  for(const ch of t){ if(ch===q[i]) i++; if(i===q.length) return true; }
+  return false;
+}
+function esc(s){ return s.replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function hl(t, q){
+  const e = esc(t);
+  if(!q || !t.toLowerCase().includes(q.toLowerCase())) return e;
+  const i = t.toLowerCase().indexOf(q.toLowerCase());
+  return esc(t.slice(0,i))+"<mark>"+esc(t.slice(i,i+q.length))+"</mark>"+esc(t.slice(i+q.length));
+}
+function doSearch(){
+  const q = document.getElementById("q").value.trim();
+  const res = document.getElementById("results");
+  const board = document.getElementById("board");
+  if(!q){ res.classList.remove("show"); res.innerHTML=""; board.style.display=""; return; }
+  const hits = [];
+  for(const date of Object.keys(state.days).sort().reverse()){
+    const dayHits = [];
+    for(const sec of SECTIONS){
+      for(const it of (state.days[date][sec.key]||[])){
+        if(fuzzy(q, it.text)) dayHits.push({sec, it});
+      }
+    }
+    if(dayHits.length) hits.push({date, dayHits});
+  }
+  board.style.display="none";
+  res.classList.add("show");
+  if(!hits.length){ res.innerHTML = `<div class="noresult">没有找到「${esc(q)}」相关的 todo</div>`; return; }
+  res.innerHTML = hits.map(h=>{
+    const rows = h.dayHits.map(x=>`<div class="resitem${x.it.done?" done":""}"><span class="tag ${x.sec.key==="other"?"moonlex":x.sec.key}">${x.sec.label}</span><span class="t">${hl(x.it.text,q)}</span></div>`).join("");
+    return `<div class="resday"><div class="d">📅 ${h.date} ${weekday(h.date)}</div>${rows}</div>`;
+  }).join("");
+}
+function shift(days){
+  const d = new Date(curDate+"T00:00:00");
+  d.setDate(d.getDate()+days);
+  curDate = todayStr(d);
+  document.getElementById("q").value=""; doSearch();
+  render();
+}
+document.getElementById("prevD").onclick = ()=>shift(-1);
+document.getElementById("nextD").onclick = ()=>shift(1);
+document.getElementById("todayBtn").onclick = ()=>{ curDate=todayStr(); document.getElementById("q").value=""; doSearch(); render(); };
+document.getElementById("q").addEventListener("input", doSearch);
+render();
+</script>
+</body>
+</html>
