@@ -7,11 +7,11 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
 <style>
 :root{
-  --bg:#F7F3EC; --card:#FFFDF9; --ink:#4A4540; --ink2:#8A8278;
-  --sage:#A9BCA4; --sage-bg:#EEF3EC; --sage-dk:#6F8A6A;
-  --blue:#A8B8C8; --blue-bg:#EEF2F6; --blue-dk:#64798E;
-  --rose:#D4AFAF; --rose-bg:#F8EFEF; --rose-dk:#A87878;
-  --line:#E8E0D4; --shadow:0 1px 4px rgba(90,80,70,.07);
+  --bg:#F2EBDD; --card:#FFFBF2; --ink:#33302B; --ink2:#6E675D;
+  --sage:#7FA07A; --sage-bg:#D8E6D5; --sage-dk:#47704A;
+  --blue:#7E97AC; --blue-bg:#D7E2EC; --blue-dk:#40607C;
+  --rose:#C08F8F; --rose-bg:#F0DADA; --rose-dk:#8F5656;
+  --line:#DACFBE; --shadow:0 1px 4px rgba(90,80,70,.07);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif;min-height:100vh}
@@ -27,7 +27,7 @@ h1 .accent{color:var(--rose-dk)}
 .todaybtn:hover{color:var(--sage-dk);border-color:var(--sage)}
 .searchbar{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);margin-bottom:22px}
 .searchbar input{flex:1;border:none;outline:none;font-size:15px;background:transparent;color:var(--ink)}
-.searchbar input::placeholder{color:#B9B0A2}
+.searchbar input::placeholder{color:#9A8F7D}
 .searchhint{font-size:12px;color:var(--ink2);white-space:nowrap}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 @media(max-width:900px){.cols{grid-template-columns:1fr}}
@@ -38,14 +38,14 @@ h1 .accent{color:var(--rose-dk)}
 .col.muzim{background:var(--blue-bg)} .col.muzim h2{color:var(--blue-dk)}
 .col.moonlex{background:var(--rose-bg)} .col.moonlex h2{color:var(--rose-dk)}
 .item{display:flex;align-items:flex-start;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:grab;transition:opacity .15s, transform .1s}
-.item.hot{border-color:#E3B49A;background:#FDF6F0}
+.item.hot{border-color:#D99A76;background:#FBEADB}
 .item.dragging{opacity:.4}
 .item.dropover{border-color:var(--blue);transform:scale(1.01)}
-.item .cb{flex:none;width:19px;height:19px;margin-top:1px;border:2px solid #C9BFB2;border-radius:6px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;transition:all .15s;background:#fff}
+.item .cb{flex:none;width:19px;height:19px;margin-top:1px;border:2px solid #A89C88;border-radius:6px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;transition:all .15s;background:#fff}
 .item .cb:hover{border-color:var(--sage-dk)}
 .item.done .cb{background:var(--sage);border-color:var(--sage)}
 .item .txt{flex:1;font-size:14px;line-height:1.55;word-break:break-word}
-.item.done .txt{text-decoration:line-through;color:#B4AB9E}
+.item.done .txt{text-decoration:line-through;color:#9C9281}
 .item .del{flex:none;border:none;background:none;color:#CFC6B8;font-size:15px;cursor:pointer;padding:0 2px;visibility:hidden}
 .item:hover .del{visibility:visible}
 .item .del:hover{color:var(--rose-dk)}
@@ -56,7 +56,7 @@ h1 .accent{color:var(--rose-dk)}
 .addbox button:hover{color:var(--sage-dk)}
 .item.sub{margin-left:26px;background:transparent;border-style:dashed;cursor:default}
 .item.sub .txt{font-size:12.5px;color:#9A9184}
-.empty{font-size:12.5px;color:#B9B0A2;padding:8px 4px 12px;font-style:italic}
+.empty{font-size:12.5px;color:#9A8F7D;padding:8px 4px 12px;font-style:italic}
 .results{display:none}
 .results.show{display:block}
 .resday{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:12px;box-shadow:var(--shadow)}
@@ -66,9 +66,9 @@ h1 .accent{color:var(--rose-dk)}
 .tag.dex{background:var(--sage-bg);color:var(--sage-dk)}
 .tag.muzim{background:var(--blue-bg);color:var(--blue-dk)}
 .tag.moonlex{background:var(--rose-bg);color:var(--rose-dk)}
-.resitem.done .t{text-decoration:line-through;color:#B4AB9E}
+.resitem.done .t{text-decoration:line-through;color:#9C9281}
 mark{background:#F3E3B3;border-radius:3px;padding:0 1px}
-footer{margin-top:34px;text-align:center;font-size:12px;color:#B9B0A2}
+footer{margin-top:34px;text-align:center;font-size:12px;color:#9A8F7D}
 .noresult{padding:30px;text-align:center;color:var(--ink2);font-size:14px}
 </style>
 </head>
