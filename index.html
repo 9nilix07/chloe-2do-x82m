@@ -101,7 +101,7 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 5;
+const AVERSION = 6;
 const SEED = {
  "2026-12-03": {
   "dex": [
@@ -144,7 +144,8 @@ const SEED = {
    "Will Hall：确认接受前 3 分钟 integration——等批准",
    "Katarina Mogus（CAA）：预算闭环，对方说预算开了再合作——存档",
    "新回复待读：UrAvgConsumer / Homestead Garage（CES）/ This is Tech Today / JuanBagnell / thelizjune / deskculture / Silenced Tech / Able And His Table / Kit Betts-Masters / A Designer's Life",
-   "imanelachis：Cecilia 已回复（含截图）——跟踪",],
+   "imanelachis：Cecilia 已回复（含截图）——跟踪",
+   "DailyTested：样品包裹跟进中，对方去问创作者是否收到货——等确认后回复",],
   "muzim": [
    "techunboxingreviews：终版已产出，Anne 会按新 campaign 口径改好再回——等更新版（对方抱怨更新来太晚，回复语气放软）",
    "Spencer Scott Pugh：档期锁定（脚本 12/7、draft 12/14、上线 12/18）——记录",
@@ -153,7 +154,14 @@ const SEED = {
   "other": []
  }
 };
-const UPDATES = {};
+const UPDATES = {
+ "2026-12-03": [
+  {"match":"Tausif Hussain", "done":true, "note":"⏳ 已回复对方，等回应（Tausif Hussain）"}
+ ],
+ "2026-12-04": [
+  {"match":"wordswithruss", "note":"⏳ Adam 今日再次跟进 1 月 campaign（wordswithruss）"}
+ ]
+};
 const ARCHIVE = {};
 
 function todayStr(d){ d=d||new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
