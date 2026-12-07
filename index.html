@@ -101,7 +101,7 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 105;
+const AVERSION = 106;
 const SEED = {
  "2026-12-07": {
   "dex": [
@@ -617,6 +617,8 @@ function doSearch(){
   {"match":"Astral Tech 报价（Blake）", "note":"⏳ Chloe 三次还价（12-07 19:36）：TA Tech Tips（Nick）从 Blake 要的 $4,500 还到 $3,500，等 Blake 回应；astraltechs $2,000 Blake 今天向品牌确认中（Blake/Astral Tech 还价 19:36）"},
   {"match":"Astral Tech 报价（Blake）", "note":"⏳ Blake 19:52 回：Nick（TA Tech Tips）绝对底价 $4,250 不能再降（理由：一月 CES 曝光档期、他最高播放内容就在可穿戴品类）；astraltechs $2,000 确认可行，催定。决策：接 $4,250+$2,000（合计 $6,250）或放弃 Nick 只保 astraltechs（Blake/TA Tech Tips 底价 19:52）"},
   {"match":"报价评估 ×1（Blake", "note":"⏳ Blake 19:52 最新：Nick 底价 $4,250、astraltechs $2,000 可行，合计 $6,250，催定（Blake/TA Tech Tips 底价 19:52）"},
+  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Chloe 19:57 已回 Blake 接受底价：Nick $4,250 + astraltechs $2,000（合计 $6,250）二次提交品牌审批并承诺有结果即回复，Blake 点赞认可；周一前要给 Blake 确定答复+两位 creator 合同，就等 Vocci 审批（Blake/Astral Tech 接受底价 19:57）"},
+  {"match":"报价评估 ×1（Blake", "note":"⏳ Chloe 19:57 已接受底价并二次提交品牌审批（合计 $6,250），等 Vocci 审批结果回复 Blake（Blake/Astral Tech 接受底价 19:57）"},
 ];
     for(const sec of SECTIONS){
       for(const it of (state.days[date][sec.key]||[])){
