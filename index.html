@@ -101,7 +101,7 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 94;
+const AVERSION = 95;
 const SEED = {
  "2026-12-07": {
   "dex": [
@@ -271,7 +271,8 @@ const UPDATES = {
   {"match":"Nikias Molina（YCA Yama）", "note":"⏳ Cecilia 12-07 11:06 催 Yama 尽快发签约详细信息——合同卡在对方信息上，继续催办（Nikias 签约信息 12-07）"},
   {"match":"DailyTested（CES 2027 thread）", "note":"⏳ DailyTested 已收到合同（12-07 15:33）：回复会审阅后签回，继续等签回，若明天仍无动静再催（DailyTested 签回 12-07）"},
   {"match":"AI Future 二次催回复", "done":true, "note":"⏳ Chloe 已还价（12-07 16:09）：dedicated 长视频还 $1,300（对方报 $2,000），投放权缩到 1 个月 + description link，目标上线 12 月–1 月，已附 content brief，等对方回复（AI Future 还价 12-07）"},
-  {"match":"AI Future 二次催回复", "note":"⏳ AI Future 还价回来（12-07 16:26）：$2,000 是标准价、$1,300 不覆盖制作成本，但预算加到 $1,500 就愿意推进——决策：接 $1,500、坚持 $1,300、或放弃（AI Future 二次还价 12-07）"}
+  {"match":"AI Future 二次催回复", "note":"⏳ AI Future 还价回来（12-07 16:26）：$2,000 是标准价、$1,300 不覆盖制作成本，但预算加到 $1,500 就愿意推进——决策：接 $1,500、坚持 $1,300、或放弃（AI Future 二次还价 12-07）"},
+  {"match":"AI Future 二次催回复", "done":true, "note":"⏳ Chloe 已回复（12-07 16:35）：按 $1,500 口径提交品牌团队审核，并追加请对方提供后台受众数据（demographics/top geo/年龄性别）随提案一并送审（12-07 16:38），等品牌审批与对方数据（AI Future 送审 12-07）"}
  ],
  "2026-12-06": [
   {"match":"deskculture（Denis，斯洛文尼亚）接受 €300", "done":true, "note":"⏳ Cecilia 已发出合同（12-07 13:41）：答复付款走 Wire Transfer，并请 Denis 提供 TikTok/YouTube 链接，等签回后安排寄样（deskculture 合同 12-07）"},
@@ -365,9 +366,11 @@ const UPDATES = {
   {"match":"Tool Review（Farhan Sheikh）：修改版脚本已到", "note":"⏳ Mailsuite 提醒（12-07 上午）：Tool Review 线程里 6 天前发出的邮件被打开，Farhan 可能在准备交 draft——继续等，暂无动作（Tool Review 开信 12-07）"},
   {"match":"TechMagnet（Thomas）", "note":"⏳ Chloe 已读 Thomas 12/2 来信（12-06 上午标记已读）：对方愿意二搭但两枚样品都不在手上，寄样决策仍待你定（TechMagnet 已读）"},
   {"match":"IoT Forge 还价回来", "done":true, "note":"⏳ Chloe 已回复（12-07 16:24）：两档方案（$1,200 含 1 个月投放权 / $1,000 纯 organic）提交品牌团队审批，有结果即回，等品牌审批（IoT Forge 12-07）"},
-  {"match":"lukemiani：Shane 再致歉", "note":"⏳ Chloe 已回复 Shane（12-07 16:23）：致谢并请继续催 Luke 尽快交齐视频标题与 raw files，继续等（lukemiani 12-07）"}
+  {"match":"lukemiani：Shane 再致歉", "note":"⏳ Chloe 已回复 Shane（12-07 16:23）：致谢并请继续催 Luke 尽快交齐视频标题与 raw files，继续等（lukemiani 12-07）"},
+  {"match":"NewMan DIY 二搭成交", "note":"⏳ Chloe 已回复（12-07 16:59）：请对方把视频控制在 4–5 分钟，确认后立即提交品牌团队审核，等对方确认（NewMan DIY 时长 12-07）"},
+  {"match":"Daniel Romero 二搭还价", "done":true, "note":"⏳ Chloe 已还价（12-07 17:13）：$1,800 做 7 分钟以内对比视频（对方报 $2,000 all-in <5 分钟），打二搭感情牌请对方让价，等回复（Daniel Romero 还价 12-07）"}
  ]
- };
+};
 const ARCHIVE = {};
 
 function todayStr(d){ d=d||new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
