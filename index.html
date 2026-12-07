@@ -101,7 +101,7 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 108;
+const AVERSION = 109;
 const SEED = {
  "2026-12-07": {
   "dex": [
@@ -309,7 +309,10 @@ const UPDATES = {
   {"match":"Under 3 Minute Reviews（Nathan Begnaud）确认合作", "note":"⏳ 合同已发出（12-07 18:04 Cecilia），等签回后寄样（Nathan 合同 12-07）"},
   {"match":"deskculture（Denis，斯洛文尼亚）接受 €300 成交条款", "note":"⏳ Denis 已签回合同（12-07），待我方会签寄回；颜色确认是 LUX（deskculture 签回 12-07）"},
   {"match":"Denis 第二封信追加", "note":"⏳ 颜色更正为 LUX（他笔误写成 Luc），寄样按 LUX 确认库存（deskculture 颜色 12-07）"},
-  {"match":"报价评估 ×1（Tech Dad", "note":"⏳ Ensar 已报单条对比片 $3,700（从 $4,000 让步）并加码送权益，催锁 1 月 slot——见今日新报价条目（Tech Dad 报价 12-07）"}
+  {"match":"报价评估 ×1（Tech Dad", "note":"⏳ Ensar 已报单条对比片 $3,700（从 $4,000 让步）并加码送权益，催锁 1 月 slot——见今日新报价条目（Tech Dad 报价 12-07）"},
+  {"match":"报价评估 ×1（TechlnBlack", "note":"⏳ Chloe 已回 Tad（12-07 18:52）：先把 CES 话题引向 Vocci Slot 1 integration，内部确认品牌侧 CES 名额后再答复组团报价（TechlnBlack CES 12-07）"},
+  {"match":"TechlnBlack 回程物流异常", "note":"⏳ Chloe 已回 Tad（12-07 18:52）：包裹已到英国、预计后天开始本地派送，已同步给他，继续跟踪到仓（TechlnBlack 物流回复 12-07）"},
+  {"match":"Tochi Buildz 报价", "note":"⏳ Chloe 已还价 $1,000（12-07 19:55：60–90s integration、投放权缩到 1 个月、目标 12 月上线）；Tochi 20:57 回：坚持 $2,500（纯 integration）/ $3,000（含 1 个月 Meta+Google 投放），明说 $1,000 是上限就放弃——决策更新为：接 $2,500/$3,000 或放弃（Tochi Buildz 还价 12-07）"}
  ],
  "2026-12-06": [
   {"match":"deskculture（Denis，斯洛文尼亚）接受 €300", "done":true, "note":"⏳ Cecilia 已发出合同（12-07 13:41）：答复付款走 Wire Transfer，并请 Denis 提供 TikTok/YouTube 链接，等签回后安排寄样（deskculture 合同 12-07）"},
@@ -322,7 +325,8 @@ const UPDATES = {
   {"match":"Under 3 Minute Reviews（Nathan Begnaud）确认合作", "note":"⏳ Cecilia 再催 Nathan（12-07 15:41）：要尽快回寄样详细信息（地址+联系方式），合作已批、$300 条款确认，寄样越快越能赶上 12 月发布窗口（Nathan 催寄样 12-07）"},
   {"match":"Under 3 Minute Reviews（Nathan Begnaud）确认合作", "note":"⏳ Cecilia 已发出合同（12-07 17:04）：请 Nathan 查收签署，等他签回后安排寄样（Nathan 合同 12-07）"},
   {"match":"Yeison Ospina（英国 tech reviewer", "done":true, "note":"⏳ Chloe 已回复（12-07 16:02）：请他先报 Option 1 期望价格再对齐预算；确认戒指可寄英国；Halliday G2 Q4 名额已满无法安排（已婉拒并说明）；已附 brief，等他报价（Yeison Ospina 12-07）"},
-  {"match":"Flowtica（Ariel Fan）", "done":true, "note":"⏳ Chloe 已读该知会邮件（12-07 16:44 前）：Flowtica 群线程已查收，暂无后续动作（Flowtica 已读 12-07）"}
+  {"match":"Flowtica（Ariel Fan）", "done":true, "note":"⏳ Chloe 已读该知会邮件（12-07 16:44 前）：Flowtica 群线程已查收，暂无后续动作（Flowtica 已读 12-07）"},
+  {"match":"techunboxingreviews", "note":"⏳ Chloe 已回 Anne（12-07 20:19）：上线前提供追踪链接+折扣码；明确拒绝 TinyURL/Bitly 转链（会破坏归因链）；draft/标题/封面已提交内部审核，审完即回（techunboxingreviews 12-07）"}
  ],
  "2026-12-03": [
   {"match":"Tausif Hussain", "done":true, "note":"⏳ 已回复对方，等回应（Tausif Hussain）"},
@@ -384,7 +388,10 @@ const UPDATES = {
   {"match":"Tool Review（Farhan Sheikh）", "done":true, "note":"⏳ 修改版脚本已到（12/5 Farhan 回信），他随后发视频 draft——以 12-05 新条目为准（Farhan Sheikh 12-05）"},
   {"match":"Michael Tobin V3：先回", "note":"⏳ Mailsuite 提醒：发给 Ori 的「内部审核中」邮件尚未被打开，确认送达或换渠道触达（Michael Tobin）"},
   {"match":"Michael Tobin V3：先回", "note":"⏳ Mailsuite 二次提醒（12/5）：邮件仍未被 Ori 打开，建议换渠道直接触达（短信/电话/备用邮箱）（Michael Tobin 二次提醒）"},
-  {"match":"Michael Tobin V3：先回", "note":"⏳ Mailsuite 三次提醒（12/6）：发给 Ori 的邮件仍未被打开，尽快换渠道触达，别卡在审稿确认上（Michael Tobin 三次提醒）"}
+  {"match":"Michael Tobin V3：先回", "note":"⏳ Mailsuite 三次提醒（12/6）：发给 Ori 的邮件仍未被打开，尽快换渠道触达，别卡在审稿确认上（Michael Tobin 三次提醒）"},
+  {"match":"Maria Avezov 报价（今晚 21:08 到）", "done":true, "note":"⏳ 已定口径（12-07 20:24）：接受 Maria $1,000 反报价，提交品牌审批（Maria Avezov 接受 12-07）"},
+  {"match":"Naseem Speach：确认接受", "note":"⏳ Chloe 还价（12-07 20:21）：Q4 合作多、预算紧，请 Naseem 以 $1,200 成交（原接受 $1,500），等对方回复（Naseem Speach 还价 12-07）"},
+  {"match":"新回复待读", "note":"⏳ Chloe 已跟进 Silenced Tech（12-07 19:44）：催问 1 月排期更新，等回复（Silenced Tech 12-07）"}
  ],
  "2026-12-05": [
   {"match":"Kit Betts-Masters 终版视频已到", "done":true, "note":"⏳ Cecilia 已审片回复（12-06 23:28）：整体很好，唯一问题是 Vocci 发音错误，已附正确发音请 Kit 修改；Kit 有 slot 可上线，等修改版回来确认即放行（Kit Betts-Masters 发音）"},
@@ -410,7 +417,12 @@ const UPDATES = {
   {"match":"lukemiani：Shane 再致歉", "note":"⏳ Chloe 已回复 Shane（12-07 16:23）：致谢并请继续催 Luke 尽快交齐视频标题与 raw files，继续等（lukemiani 12-07）"},
   {"match":"NewMan DIY 二搭成交", "note":"⏳ Chloe 已回复（12-07 16:59）：请对方把视频控制在 4–5 分钟，确认后立即提交品牌团队审核，等对方确认（NewMan DIY 时长 12-07）"},
   {"match":"Daniel Romero 二搭还价", "done":true, "note":"⏳ Chloe 已还价（12-07 17:13）：$1,800 做 7 分钟以内对比视频（对方报 $2,000 all-in <5 分钟），打二搭感情牌请对方让价，等回复（Daniel Romero 还价 12-07）"},
-  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chloe 已回 Chino（12-07 下午）：$1,000 套餐提交品牌团队审批，批后即回，并请对方后续回信 CC Ariel/Cecilia；Chino 确认收到、配合 CC。等品牌审批 + 安排寄 Stream 样品（US 8）（NFT TIGERS 送审 12-07）"}
+  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chloe 已回 Chino（12-07 下午）：$1,000 套餐提交品牌团队审批，批后即回，并请对方后续回信 CC Ariel/Cecilia；Chino 确认收到、配合 CC。等品牌审批 + 安排寄 Stream 样品（US 8）（NFT TIGERS 送审 12-07）"},
+  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chino 再确认（12-07 19:23）：期待品牌审批结果，后续邮件会 CC Ariel 和 Cecilia（NFT TIGERS 确认 12-07）"},
+  {"match":"TechMagnet（Thomas）", "done":true, "note":"⏳ Chloe 已回 Thomas（12-07 18:03）：本次先不推进、保持联系后续再看机会，寄样暂缓，事项关闭（TechMagnet 关闭 12-07）"},
+  {"match":"Will Hall 合作告吹", "note":"⏳ Chloe 再次跟进（12-07 19:43）：已向品牌同步 Will 12 月无档，品牌仍期待合作，问 Will 1 月–2 月初档期，等回复（Will Hall 再跟 12-07）"},
+  {"match":"报价评估 ×1（待你定口径）", "done":true, "note":"⏳ 已定口径（12-07 20:24）：接受 Maria $1,000 反报价，提交品牌团队审批，批后即回（Maria Avezov 定口径 12-07）"},
+  {"match":"Maria Avezov｜打包 $1,250", "note":"⏳ 成交推进：Chloe 接受 $1,000 反报价（12-07 20:24），已提交品牌审批（Maria Avezov $1,000 12-07）"}
  ]
 };
 const ARCHIVE = {};
@@ -631,18 +643,7 @@ function doSearch(){
   if(!q){ res.classList.remove("show"); res.innerHTML=""; board.style.display=""; return; }
   const hits = [];
   for(const date of Object.keys(state.days).sort().reverse()){
-    const dayHits = [  {"match":"报价评估 ×1（Tech Dad", "note":"⏳ 单条报价已到（12-07 19:01 Ensar 来信）：dedicated comparison $3,700，附赠 full organic usage rights + 1 个月付费投放权 + description link，称这些通常单独计费，决策：接 $3,700、再还或放弃（Tech Dad 单条报价 12-07）"},
-  {"match":"Able And His Table：包裹派送异常", "note":"⏳ Bob 回复（12-07 19:31）：tracking 显示尚未尝试派送、承运商会再试投；他问戒指近 3 个月是否有更新，若有可直接借朋友的开拍省时间，需回他戒指是否更新并继续盯派送（Able And His Table 19:31）"},
-  {"match":"TechMagnet（Thomas）", "done":true, "note":"⏳ Chloe 已回 Thomas（12-07 18:03）：本次先不推进、保持联系后续再看机会，寄样暂缓，事项关闭（TechMagnet 关闭 12-07）"},
-  {"match":"TechlnBlack 回程物流异常", "note":"⏳ Chloe 已回 Tad（12-07 18:52）：包裹已到英国、预计后天开始本地派送；CES 话题引向 Vocci Slot 1 integration，先问品牌侧还有没有 CES 名额再答复（TechlnBlack 物流 12-07）"},
-  {"match":"报价评估 ×1（TechlnBlack", "note":"⏳ Chloe 已回 Tad（12-07 18:52）：先把 CES 话题引向 Vocci Slot 1 integration，内部确认品牌侧名额后再答复组团报价（TechlnBlack CES 12-07）"},
-  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chino 确认（12-07 19:23）：期待品牌审批结果，后续邮件会 CC Ariel 和 Cecilia（NFT TIGERS 12-07）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Chloe 三次还价（12-07 19:36）：TA Tech Tips（Nick）从 Blake 要的 $4,500 还到 $3,500，等 Blake 回应；astraltechs $2,000 Blake 今天向品牌确认中（Blake/Astral Tech 还价 19:36）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Blake 19:52 回：Nick（TA Tech Tips）绝对底价 $4,250 不能再降（理由：一月 CES 曝光档期、他最高播放内容就在可穿戴品类）；astraltechs $2,000 确认可行，催定。决策：接 $4,250+$2,000（合计 $6,250）或放弃 Nick 只保 astraltechs（Blake/TA Tech Tips 底价 19:52）"},
-  {"match":"报价评估 ×1（Blake", "note":"⏳ Blake 19:52 最新：Nick 底价 $4,250、astraltechs $2,000 可行，合计 $6,250，催定（Blake/TA Tech Tips 底价 19:52）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Chloe 19:57 已回 Blake 接受底价：Nick $4,250 + astraltechs $2,000（合计 $6,250）二次提交品牌审批并承诺有结果即回复，Blake 点赞认可；周一前要给 Blake 确定答复+两位 creator 合同，就等 Vocci 审批（Blake/Astral Tech 接受底价 19:57）"},
-  {"match":"报价评估 ×1（Blake", "note":"⏳ Chloe 19:57 已接受底价并二次提交品牌审批（合计 $6,250），等 Vocci 审批结果回复 Blake（Blake/Astral Tech 接受底价 19:57）"},
-];
+    const dayHits = [];
     for(const sec of SECTIONS){
       for(const it of (state.days[date][sec.key]||[])){
         if(fuzzy(q, it.text)) dayHits.push({sec, it});
