@@ -101,7 +101,7 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 104;
+const AVERSION = 105;
 const SEED = {
  "2026-12-07": {
   "dex": [
@@ -615,6 +615,8 @@ function doSearch(){
   {"match":"报价评估 ×1（TechlnBlack", "note":"⏳ Chloe 已回 Tad（12-07 18:52）：先把 CES 话题引向 Vocci Slot 1 integration，内部确认品牌侧名额后再答复组团报价（TechlnBlack CES 12-07）"},
   {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chino 确认（12-07 19:23）：期待品牌审批结果，后续邮件会 CC Ariel 和 Cecilia（NFT TIGERS 12-07）"},
   {"match":"Astral Tech 报价（Blake）", "note":"⏳ Chloe 三次还价（12-07 19:36）：TA Tech Tips（Nick）从 Blake 要的 $4,500 还到 $3,500，等 Blake 回应；astraltechs $2,000 Blake 今天向品牌确认中（Blake/Astral Tech 还价 19:36）"},
+  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Blake 19:52 回：Nick（TA Tech Tips）绝对底价 $4,250 不能再降（理由：一月 CES 曝光档期、他最高播放内容就在可穿戴品类）；astraltechs $2,000 确认可行，催定。决策：接 $4,250+$2,000（合计 $6,250）或放弃 Nick 只保 astraltechs（Blake/TA Tech Tips 底价 19:52）"},
+  {"match":"报价评估 ×1（Blake", "note":"⏳ Blake 19:52 最新：Nick 底价 $4,250、astraltechs $2,000 可行，合计 $6,250，催定（Blake/TA Tech Tips 底价 19:52）"},
 ];
     for(const sec of SECTIONS){
       for(const it of (state.days[date][sec.key]||[])){
