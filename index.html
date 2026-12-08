@@ -101,7 +101,7 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 139;
+const AVERSION = 140;
 const SEED = {
  "2026-12-08": {
   "dex": [
@@ -327,198 +327,785 @@ const SEED = {
 };
 const UPDATES = {
  "2026-12-08": [
-  {"match":"Nikias Molina（YCA Yama）", "note":"⏳ 签约信息已到（Ivana 12-08 06:16 发）：法定姓名 + Girona 收件地址 + 电话 + 邮箱齐全，另开 EXECUTION 线程要 brief/素材/追踪链接——转合同起草与执行，详见 12-08 新条目（Nikias Molina 信息到 12-08）"},
-  {"match":"IoT Forge 还价回来", "note":"⏳ Uladzislau 确认收到（12-08 01:10）：'looking forward to hearing back'，无催办，仍等品牌审批结果出来即回（IoT Forge 确认 12-08）"},
-  {"match":"techunboxingreviews", "note":"⏳ Team Daniel ❤️ reaction 确认收到 Chloe 12-07 20:19 去信（拒绝 TinyURL/Bitly 转链、draft 已提交内部审核）——无新动作，等内部审片结果出来再回 Anne（techunboxingreviews ❤️ 12-08）"},
-  {"match":"Mariam（heyitsmariamugc", "note":"⏳ Cecilia 已回复 Mariam（12-08 10:30）：付款正在安排中，细节稍后同步——催款情绪先稳住，跟进付款细节与通道（SEPA/PayPal）落实，别再说没时间表（Mariam 付款安排 12-08）"},
-  {"match":"新回复待读", "note":"⏳ Silenced Tech 已回复（Abdikarin 12-08 10:56）：排期全满含 1 月，推荐替代频道 EpicReviewHub——转 12-08 新条目决策，此项不再是单纯等回复（Silenced Tech 回复 12-08）"},
-  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ 品牌审批通过，Chloe 已发最终条款确认（12-08 10:32）：$1,000 = dedicated 对比长视频 Vocci vs Stream + 1 个月投放权；Vocci 戒指用他现有的不另寄，Stream 样品 US 8 寄出拍完退回；各 2 轮脚本/视频修改，建议样品在途时先写脚本——已索要收件地址，等 Chino 回复即寄样（NFT TIGERS 条款确认 12-08）"},
-  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chino 已发收件地址（12-08 12:56，菲律宾 Quezon City，Christian Jacob de Dios）——可安排寄 Stream 样品（US 8），寄出后对方即开拍，建议在途期间先催脚本（NFT TIGERS 地址到 12-08）"},
-  {"match":"TechlnBlack 回程物流异常", "note":"⏳ Tad 回复 'Perfect, thank you!'（12-08 03:07）确认我方安排，Chloe ❤️ reaction 收尾（10:35）——物流沟通闭环，继续跟踪到仓（TechlnBlack 物流确认 12-08）"},
-  {"match":"Top5 Gadgets 换设备 12-08", "note":"⏳ Chloe 已回复（12-08 11:49）：提议对方加 WhatsApp（+86 173 0201 1935）拉群、让 Muzim 工程师直接远程排障（同款问题已成功解决多例），若排障仍不成立立即安排发货前测试过的 replacement unit——等对方回应是否加群/排障结果，别再只邮件往返（Top5 Gadgets 排障方案 12-08）"},
-  {"match":"Marlipiegos 回信报价", "note":"⏳ 对方还价回来（12-08 07:03）：从 $800 让到 $750 同款交付，距我方 $300 出价仍差 $450——转 12-08 报价评估新条目（Marlipiegos 还价 12-08）"},
-  {"match":"Kalman Dong：更新脚本今早已到", "note":"⏳ 今天 12/8 是首版 draft 交期，Cecilia 12-08 11:18 催问确切交付时间（圣诞 campaign 预审排期紧）——等他回 draft（Kalman 催稿 12-08）"},
-  {"match":"Tool Review（Farhan Sheikh）：修改版脚本已到", "note":"⏳ Cecilia 12-08 11:36 催 Farhan 交视频 draft 的确切时间以排期（脚本 12-06 已放行开拍）——等他回交付时间（Tool Review 催片 12-08）"},
-  {"match":"jerw.in（Jerwin）：更正合同已签回", "note":"⏳ Cecilia 已逐条回复 Jerwin（12-08 11:48）：$1,500 确认美元、银行/wire 手续费我方全包、修改一般不超过 3 轮且极少重拍、样品已安排寄首尔（tracking 稍后给）、戒指归他不用退回——但 ③ 30 天付费投放起算时间 + clause 8 成片修改需他批准这条没答，且「≤3 轮」未直接确认合同里 minimum 2 rounds 是上限措辞，可能还要补一封对齐；下一步等他交脚本（jerw.in 条款回复 12-08）"},
-  {"match":"deskculture（Denis，斯洛文尼亚）接受 €300", "note":"⏳ 合同双方签妥（Cecilia 12-08 11:56 回传双签版）：Creative Brief / 官网 / Desktop 安装包已发，可开写脚本，寄样单号稍后给——等 Denis 回脚本交付时间（deskculture 双签 12-08）"},
-  {"match":"Gyges Labs（Influenzify Media", "note":"⏳ 合同双方签妥（Cecilia 12-08 12:01 回传双签版）：brief 与产品资料已发、可开写脚本，寄样单号稍后给——等 Rihan 回脚本交付时间（Gyges/Influenzify 双签 12-08）"},
-  {"match":"🔴 sourcewithjordan（Jordan Lewis）合同签前提 4 处修改", "note":"⏳ Cecilia 已逐条回复 Jordan（12-08 11:56）：4 处全部接受（30 天投放到期停投、organic 帖保留；feedback/cure period 照改；revision 改 up to 2 rounds；8% 佣金 + $20 off 码可加），只反问一点——affiliate 佣金有效期 1 个月、到期不再计提，问他是否接受。他确认后立即出修订版合同送签（sourcewithjordan 条款回复 12-08）"}
+  {
+   "match": "Nikias Molina（YCA Yama）",
+   "note": "⏳ 签约信息已到（Ivana 12-08 06:16 发）：法定姓名 + Girona 收件地址 + 电话 + 邮箱齐全，另开 EXECUTION 线程要 brief/素材/追踪链接——转合同起草与执行，详见 12-08 新条目（Nikias Molina 信息到 12-08）"
+  },
+  {
+   "match": "IoT Forge 还价回来",
+   "note": "⏳ Uladzislau 确认收到（12-08 01:10）：'looking forward to hearing back'，无催办，仍等品牌审批结果出来即回（IoT Forge 确认 12-08）"
+  },
+  {
+   "match": "techunboxingreviews",
+   "note": "⏳ Team Daniel ❤️ reaction 确认收到 Chloe 12-07 20:19 去信（拒绝 TinyURL/Bitly 转链、draft 已提交内部审核）——无新动作，等内部审片结果出来再回 Anne（techunboxingreviews ❤️ 12-08）"
+  },
+  {
+   "match": "Mariam（heyitsmariamugc",
+   "note": "⏳ Cecilia 已回复 Mariam（12-08 10:30）：付款正在安排中，细节稍后同步——催款情绪先稳住，跟进付款细节与通道（SEPA/PayPal）落实，别再说没时间表（Mariam 付款安排 12-08）"
+  },
+  {
+   "match": "新回复待读",
+   "note": "⏳ Silenced Tech 已回复（Abdikarin 12-08 10:56）：排期全满含 1 月，推荐替代频道 EpicReviewHub——转 12-08 新条目决策，此项不再是单纯等回复（Silenced Tech 回复 12-08）"
+  },
+  {
+   "match": "NFT TIGERS SPOTON 二搭成交",
+   "note": "⏳ 品牌审批通过，Chloe 已发最终条款确认（12-08 10:32）：$1,000 = dedicated 对比长视频 Vocci vs Stream + 1 个月投放权；Vocci 戒指用他现有的不另寄，Stream 样品 US 8 寄出拍完退回；各 2 轮脚本/视频修改，建议样品在途时先写脚本——已索要收件地址，等 Chino 回复即寄样（NFT TIGERS 条款确认 12-08）"
+  },
+  {
+   "match": "NFT TIGERS SPOTON 二搭成交",
+   "note": "⏳ Chino 已发收件地址（12-08 12:56，菲律宾 Quezon City，Christian Jacob de Dios）——可安排寄 Stream 样品（US 8），寄出后对方即开拍，建议在途期间先催脚本（NFT TIGERS 地址到 12-08）"
+  },
+  {
+   "match": "TechlnBlack 回程物流异常",
+   "note": "⏳ Tad 回复 'Perfect, thank you!'（12-08 03:07）确认我方安排，Chloe ❤️ reaction 收尾（10:35）——物流沟通闭环，继续跟踪到仓（TechlnBlack 物流确认 12-08）"
+  },
+  {
+   "match": "Top5 Gadgets 换设备 12-08",
+   "note": "⏳ Chloe 已回复（12-08 11:49）：提议对方加 WhatsApp（+86 173 0201 1935）拉群、让 Muzim 工程师直接远程排障（同款问题已成功解决多例），若排障仍不成立立即安排发货前测试过的 replacement unit——等对方回应是否加群/排障结果，别再只邮件往返（Top5 Gadgets 排障方案 12-08）"
+  },
+  {
+   "match": "Marlipiegos 回信报价",
+   "note": "⏳ 对方还价回来（12-08 07:03）：从 $800 让到 $750 同款交付，距我方 $300 出价仍差 $450——转 12-08 报价评估新条目（Marlipiegos 还价 12-08）"
+  },
+  {
+   "match": "Kalman Dong：更新脚本今早已到",
+   "note": "⏳ 今天 12/8 是首版 draft 交期，Cecilia 12-08 11:18 催问确切交付时间（圣诞 campaign 预审排期紧）——等他回 draft（Kalman 催稿 12-08）"
+  },
+  {
+   "match": "Tool Review（Farhan Sheikh）：修改版脚本已到",
+   "note": "⏳ Cecilia 12-08 11:36 催 Farhan 交视频 draft 的确切时间以排期（脚本 12-06 已放行开拍）——等他回交付时间（Tool Review 催片 12-08）"
+  },
+  {
+   "match": "jerw.in（Jerwin）：更正合同已签回",
+   "note": "⏳ Cecilia 已逐条回复 Jerwin（12-08 11:48）：$1,500 确认美元、银行/wire 手续费我方全包、修改一般不超过 3 轮且极少重拍、样品已安排寄首尔（tracking 稍后给）、戒指归他不用退回——但 ③ 30 天付费投放起算时间 + clause 8 成片修改需他批准这条没答，且「≤3 轮」未直接确认合同里 minimum 2 rounds 是上限措辞，可能还要补一封对齐；下一步等他交脚本（jerw.in 条款回复 12-08）"
+  },
+  {
+   "match": "deskculture（Denis，斯洛文尼亚）接受 €300",
+   "note": "⏳ 合同双方签妥（Cecilia 12-08 11:56 回传双签版）：Creative Brief / 官网 / Desktop 安装包已发，可开写脚本，寄样单号稍后给——等 Denis 回脚本交付时间（deskculture 双签 12-08）"
+  },
+  {
+   "match": "Gyges Labs（Influenzify Media",
+   "note": "⏳ 合同双方签妥（Cecilia 12-08 12:01 回传双签版）：brief 与产品资料已发、可开写脚本，寄样单号稍后给——等 Rihan 回脚本交付时间（Gyges/Influenzify 双签 12-08）"
+  },
+  {
+   "match": "🔴 sourcewithjordan（Jordan Lewis）合同签前提 4 处修改",
+   "note": "⏳ Cecilia 已逐条回复 Jordan（12-08 11:56）：4 处全部接受（30 天投放到期停投、organic 帖保留；feedback/cure period 照改；revision 改 up to 2 rounds；8% 佣金 + $20 off 码可加），只反问一点——affiliate 佣金有效期 1 个月、到期不再计提，问他是否接受。他确认后立即出修订版合同送签（sourcewithjordan 条款回复 12-08）"
+  },
+  {
+   "match": "Under 3 Minute Reviews（Nathan Begnaud）确认合作",
+   "note": "⏳ Cecilia 已回复 Nathan（12-08 13:37）：咬死 12/20 前交首稿保圣诞 rollout 排期；样品已寄出、下周到，让他等件期间先写脚本，到货即开拍——等他确认 12/20 排期即 kick off（Nathan 排期确认 12-08）"
+  }
  ],
  "2026-12-07": [
-  {"match":"Kit Betts-Masters 修改版视频已回", "note":"⏳ 品牌终审再提一处（12-07 10:21 Cecilia 已回 Kit）：Vocci 发音需全片一致，前 30 秒已标准、后段仍需重录 VO——暂不放行，等 Kit 交终版再确认周二 15:00 UK slot（Kit 终版 12-07）"},
-  {"match":"ACM Talent（Taylor Donohue）推进顺利", "done":true, "note":"⏳ 已回复（12-07 13:07）：campaign 预计 12 月上线，deliverables = 1 IG Reel + 跨发 TikTok/YT Shorts + bio link 30 天 + organic + 1 个月投放权——等 Taylor 与 courtney.rozay / kae_hope 确认报价（ACM Taylor 12-07）"},
-  {"match":"报价评估 ×1（Steven Divish", "done":true, "note":"⏳ Chloe 已还价（12-07 13:10）：预算到不了 $5,000，还 $3,200，等 Vlada 回复（Steven Divish 还价 12-07）"},
-  {"match":"Steven Divish（Vlada 代回", "done":true, "note":"⏳ 决策已落地：还价 $3,200 已发出，等对方回应（Steven Divish 12-07）"},
-  {"match":"报价评估 ×1（Tech Dad", "note":"⏳ Chloe 已回复（12-07 13:22）：Vocci 首次合作不签多条打包，请 Ensar 报单条对比视频的价格，等对方回报价（Tech Dad 12-07）"},
-  {"match":"Ugo（@ugookoh", "note":"⏳ Chloe 已回复（12-07 13:25）：主题方向定为 top tech picks / holiday gift guide，要求植入在视频前 3 分钟内，问对方 mid-roll 时长与 12 月排期，确认后即向品牌方提交申请（Ugo 12-07）"},
-  {"match":"Kit Betts-Masters 修改版视频已回", "note":"⏳ Kit 又交一版（12-07 14:23）：上一版发音错没改全（他说要改的太多），最新终版 youtu.be/zTHbdCviJw8——审这一版，通过即放行锁周二 15:00 UK slot（Kit 终版 v3 12-07）"},
-  {"match":"Kit Betts-Masters 修改版视频已回", "note":"⏳ 链接暂时打不开：Kit 确认视频已上传、YouTube 正在转 4K（12-07 14:41），等能播放后立即审片，别错过周二 15:00 UK slot（Kit 转码中 12-07）"},
-  {"match":"imanelachis：样品戒指周五已到", "note":"⏳ Cecilia 已回复致谢安抚（12-07 14:27），还透露是 Looki 的 Eleven 把 Imane 推荐过来的——等 12/9–10 交 Reel，谈长期合作时可用这层关系（Imane 安抚 12-07）"},
-  {"match":"imanelachis：样品戒指周五已到", "note":"⏳ Imane 很开心确认明天拍摄（12-07 14:36），提议加 WhatsApp（+39 333 413 1455）直接把 Reel 发来审稿——定一下是否转 WhatsApp 对接，回复她（Imane WhatsApp 12-07）"},
-  {"match":"报价评估 ×1（Influverse", "note":"⏳ Mailsuite 12-07 提醒：Influverse 线程被对方重新打开（发出 7 天后），对方仍活跃——Fabion $5,000 / hackwithantonio 的决策别拖（Influverse revival 12-07）"},
-  {"match":"Kalman Dong：更新脚本今早已到", "note":"⏳ Cecilia 今早（12-07 10:24）催 Kalman 尽早交视频：下周是圣诞 campaign pre-launch 主推期、需赶品牌审核排期——继续跟紧首版 draft（12/8）与 12/11 上线（Kalman 催交 12-07）"},
-  {"match":"Nikias Molina（YCA Yama）", "note":"⏳ Cecilia 12-07 11:06 催 Yama 尽快发签约详细信息——合同卡在对方信息上，继续催办（Nikias 签约信息 12-07）"},
-  {"match":"DailyTested（CES 2027 thread）", "note":"⏳ DailyTested 已收到合同（12-07 15:33）：回复会审阅后签回，继续等签回，若明天仍无动静再催（DailyTested 签回 12-07）"},
-  {"match":"AI Future 二次催回复", "done":true, "note":"⏳ Chloe 已还价（12-07 16:09）：dedicated 长视频还 $1,300（对方报 $2,000），投放权缩到 1 个月 + description link，目标上线 12 月–1 月，已附 content brief，等对方回复（AI Future 还价 12-07）"},
-  {"match":"AI Future 二次催回复", "note":"⏳ AI Future 还价回来（12-07 16:26）：$2,000 是标准价、$1,300 不覆盖制作成本，但预算加到 $1,500 就愿意推进——决策：接 $1,500、坚持 $1,300、或放弃（AI Future 二次还价 12-07）"},
-  {"match":"AI Future 二次催回复", "done":true, "note":"⏳ Chloe 已回复（12-07 16:35）：按 $1,500 口径提交品牌团队审核，并追加请对方提供后台受众数据（demographics/top geo/年龄性别）随提案一并送审（12-07 16:38），等品牌审批与对方数据（AI Future 送审 12-07）"},
-  {"match":"Kit Betts-Masters 修改版视频已回", "done":true, "note":"⏳ 视频已通过放行（12-07 18:34 Cecilia 确认 approved）：折扣码 Kitbetts + 追踪链接已发给 Kit，要求 10 小时后、17 小时内上线（今晚到明早窗口），待上线确认（Kit 放行 12-07）"},
-  {"match":"Ekaterine Tughushi", "note":"⏳ 第三次催款（12-07 18:15，引用链里已是第三次问付款时间），当晚已处理，见下条（Ekaterine 三催 12-07）"},
-  {"match":"Ekaterine Tughushi", "done":true, "note":"⏳ Cecilia 已给明确付款承诺（12-07 18:26）：财务流程在走，最晚下周完成、顺利本周内打款；Ekaterine 18:33 已确认收款账户信息无误（Bank of Georgia，中转 Citibank），待财务实际打款后同步水单（Ekaterine 付款承诺 12-07）"},
-  {"match":"Astral Tech 周一死线到", "done":true, "note":"⏳ 还价邮件已被打开，Blake 18:19 已回复还价（详见同日报价条目），无需换渠道触达（Astral Tech 开信 12-07）"},
-  {"match":"HelloVSTV（Vahagn）：脚本已到待审", "note":"⏳ Cecilia 已回复 Vahagn（12-07 18:36）：不要求加时长或录 Zoom 演示，只在原时长内把内容配比调成 50% Ring / 50% Desktop App（Ring 介绍压缩，Desktop 用屏幕录制或 B-roll 展示 notes/transcripts 同步整理）——等 Vahagn 回复是否接受（HelloVSTV 配比调整 12-07）"},
-  {"match":"AI Future 二次催回复", "note":"⏳ AI Future 已回传后台受众数据（12-07 18:49）：地区 US 29.5% / CA 16.1% / IN 14% / IT 9.5% / IL 5% / UK 5%；年龄 25–34 占 42.3%、18–24 16.4%、35–44 18.5%；男性 68.5%——数据齐全，随 $1,500 提案一并提交品牌团队即可（AI Future 受众数据 12-07）"},
-  {"match":"报价评估 ×1（Blake 还价 TA Tech Tips", "done":true, "note":"⏳ Blake 让到底价：Nick（TA Tech Tips）$4,250 + Astral $2,000，Chloe 已提交品牌方二次审批（12-07 晚），等批复后回 Blake（Blake 底价 12-07）"},
-  {"match":"TA Tech Tips（Blake / The Gold Studios）", "done":true, "note":"⏳ 决策已落地：对方从 $4,500 让到 $4,250（底价），已提交品牌方审批（TA Tech Tips 12-07）"},
-  {"match":"Astral Tech 周一死线到", "note":"⏳ Blake 晚间回信给底价（Nick $4,250 / Astral $2,000），我方已提交品牌方审批，等批复（Astral Tech 进展 12-07）"},
-  {"match":"Kit Betts-Masters 修改版视频已回", "done":true, "note":"⏳ 终版审核通过、已放行（12-07 18:34 Cecilia）：给折扣码 Kitbetts + 链接 c2go.cc/r/xUy3Y9，要求 10 小时后（17 小时窗口内）上线（Kit 放行 12-07）"},
-  {"match":"Ekaterine Tughushi", "done":true, "note":"⏳ Cecilia 已回复承诺付款（最晚下周、顺利本周内，12-07 18:26），Ekaterine 回 💖 接受——跟进财务实际打款（Ekaterine 12-07）"},
-  {"match":"AI Future 二次催回复", "note":"⏳ 受众数据已到（12-07 晚）：US 29.5% / CA 16.1% / IN 14% / IT 9.5%；25–34 占 42.3%；男 68.5%——可连同报价提交品牌方（AI Future 数据 12-07）"},
-  {"match":"HelloVSTV（Vahagn）：脚本已到待审", "note":"⏳ Cecilia 已回复修改意见（12-07 18:36）：不加时长、只调比例，Ring 部分压缩、Desktop App 加到 50%，等 Vahagn 确认（HelloVSTV 反馈 12-07）"},
-  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ 条款已提交品牌方审批，Chino 确认配合、后续经 Chloe CC Ariel/Cecilia（NFT Tigers 12-07）"},
-  {"match":"Under 3 Minute Reviews（Nathan Begnaud）确认合作", "note":"⏳ 合同已发出（12-07 18:04 Cecilia），等签回后寄样（Nathan 合同 12-07）"},
-  {"match":"deskculture（Denis，斯洛文尼亚）接受 €300 成交条款", "note":"⏳ Denis 已签回合同（12-07），待我方会签寄回；颜色确认是 LUX（deskculture 签回 12-07）"},
-  {"match":"Denis 第二封信追加", "note":"⏳ 颜色更正为 LUX（他笔误写成 Luc），寄样按 LUX 确认库存（deskculture 颜色 12-07）"},
-  {"match":"报价评估 ×1（Tech Dad", "note":"⏳ Ensar 已报单条对比片 $3,700（从 $4,000 让步）并加码送权益，催锁 1 月 slot——见今日新报价条目（Tech Dad 报价 12-07）"},
-  {"match":"报价评估 ×1（TechlnBlack", "note":"⏳ Chloe 已回 Tad（12-07 18:52）：先把 CES 话题引向 Vocci Slot 1 integration，内部确认品牌侧 CES 名额后再答复组团报价（TechlnBlack CES 12-07）"},
-  {"match":"TechlnBlack 回程物流异常", "note":"⏳ Chloe 已回 Tad（12-07 18:52）：包裹已到英国、预计后天开始本地派送，已同步给他，继续跟踪到仓（TechlnBlack 物流回复 12-07）"},
-  {"match":"TechlnBlack 回程物流异常", "note":"⏳ Tad 确认收到（12-08 03:07，回 'Perfect, thank you!'）——物流信息已同步完毕，等包裹到仓确认后归档；CES Slot 1 的事仍等品牌侧名额确认（TechlnBlack ack 12-08）"},
-  {"match":"Tochi Buildz 报价", "note":"⏳ Chloe 已还价 $1,000（12-07 19:55：60–90s integration、投放权缩到 1 个月、目标 12 月上线）；Tochi 20:57 回：坚持 $2,500（纯 integration）/ $3,000（含 1 个月 Meta+Google 投放），明说 $1,000 是上限就放弃——决策更新为：接 $2,500/$3,000 或放弃（Tochi Buildz 还价 12-07）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ Naseem 接受 $1,200 还价（12-07 22:45 CST），但提两个条件：upfront 预付 + 签合同——确认付款条款可接受后尽快发合同，别凉了他的成交热度（Naseem Speach 接受 12-07）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ Chloe 已回复 upfront 不可行（12-07 22:52），给出标准 50/50 口径：50% 视频草稿过审 + 50% 上线后 30 天内（Naseem Speach 付款条款 12-07）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ Naseem 还价付款条款（12-07 22:53）：接受 50/50 结构，但第二笔要求上线后 7 天内付（我方标准是 30 天）——决策：接 7 天版还是坚持 30 天，定了就发合同，别拖（Naseem Speach 付款还价 12-07）"},
-  {"match":"Under 3 Minute Reviews（Nathan Begnaud）确认合作", "note":"⏳ Nathan 已审完合同、条款无问题（12-07 23:23）：目标 12/20 前发布，但请求必要时弹性到 12/31（留足寄样、测试、审批时间）——先回复确认截止日期口径，他签回后即安排寄样（Nathan 截止弹性 12-07）"},
-  {"match":"Steven Divish（Vlada 代回", "note":"⏳ Vlada 还价回来（12-08 01:17 到）：不接 $3,200，提议 $3,000 中间价但交付缩为 1 条 YT Shorts 独家竖版视频、不跨发 4 平台——见 12-08 新条目，待你定口径（Steven Divish 还价 12-08）"},
-  {"match":"HelloVSTV（Vahagn）：脚本已到待审", "note":"⏳ Vahagn 已交修改版脚本（12-08 01:28）：按 12-07 配比反馈重做，Ring 压缩 + Desktop 占约一半——见 12-08 新条目，尽快确认放行（HelloVSTV 修改版 12-08）"},
-  {"match":"sourcewithjordan（Jordan Lewis，美国 TX）", "note":"⏳ Jordan 未直接签回，提出 4 处合同修改（12-08 07:03），改完即签——见 12-08 新条目（sourcewithjordan redlines 12-08）"},
-  {"match":"报价评估 ×1（Tech Dad 还价落地", "note":"⏳ Chloe 已还价（12-07 23:12）：dedicated 对比视频还 $2,500（对方 $3,700），表态会推动品牌团队审批促成，等 Ensar 回复（Tech Dad 还价 12-07）"},
-  {"match":"报价评估 ×1（Influverse", "note":"⏳ Chloe 已回复 Raye（12-07 23:04）：预算紧，请 hackwithantonio 以 $700 试单（1 IG Reel + 跨发 TikTok/YT Shorts 等），等 agency 回复（Influverse 还价 12-07）"},
-  {"match":"LE Fizz Agency（Rachel / LK）求 Q1 再合作", "done":true, "note":"⏳ Chloe 已回复 LK（12-07 23:22）：roster 暂无匹配人选，已告知优先 niche（tech / ADHD 相关创作者等），等对方按新方向再推人（Flowtica 回复 12-07）"}
+  {
+   "match": "Kit Betts-Masters 修改版视频已回",
+   "note": "⏳ 品牌终审再提一处（12-07 10:21 Cecilia 已回 Kit）：Vocci 发音需全片一致，前 30 秒已标准、后段仍需重录 VO——暂不放行，等 Kit 交终版再确认周二 15:00 UK slot（Kit 终版 12-07）"
+  },
+  {
+   "match": "ACM Talent（Taylor Donohue）推进顺利",
+   "done": true,
+   "note": "⏳ 已回复（12-07 13:07）：campaign 预计 12 月上线，deliverables = 1 IG Reel + 跨发 TikTok/YT Shorts + bio link 30 天 + organic + 1 个月投放权——等 Taylor 与 courtney.rozay / kae_hope 确认报价（ACM Taylor 12-07）"
+  },
+  {
+   "match": "报价评估 ×1（Steven Divish",
+   "done": true,
+   "note": "⏳ Chloe 已还价（12-07 13:10）：预算到不了 $5,000，还 $3,200，等 Vlada 回复（Steven Divish 还价 12-07）"
+  },
+  {
+   "match": "Steven Divish（Vlada 代回",
+   "done": true,
+   "note": "⏳ 决策已落地：还价 $3,200 已发出，等对方回应（Steven Divish 12-07）"
+  },
+  {
+   "match": "报价评估 ×1（Tech Dad",
+   "note": "⏳ Chloe 已回复（12-07 13:22）：Vocci 首次合作不签多条打包，请 Ensar 报单条对比视频的价格，等对方回报价（Tech Dad 12-07）"
+  },
+  {
+   "match": "Ugo（@ugookoh",
+   "note": "⏳ Chloe 已回复（12-07 13:25）：主题方向定为 top tech picks / holiday gift guide，要求植入在视频前 3 分钟内，问对方 mid-roll 时长与 12 月排期，确认后即向品牌方提交申请（Ugo 12-07）"
+  },
+  {
+   "match": "Kit Betts-Masters 修改版视频已回",
+   "note": "⏳ Kit 又交一版（12-07 14:23）：上一版发音错没改全（他说要改的太多），最新终版 youtu.be/zTHbdCviJw8——审这一版，通过即放行锁周二 15:00 UK slot（Kit 终版 v3 12-07）"
+  },
+  {
+   "match": "Kit Betts-Masters 修改版视频已回",
+   "note": "⏳ 链接暂时打不开：Kit 确认视频已上传、YouTube 正在转 4K（12-07 14:41），等能播放后立即审片，别错过周二 15:00 UK slot（Kit 转码中 12-07）"
+  },
+  {
+   "match": "imanelachis：样品戒指周五已到",
+   "note": "⏳ Cecilia 已回复致谢安抚（12-07 14:27），还透露是 Looki 的 Eleven 把 Imane 推荐过来的——等 12/9–10 交 Reel，谈长期合作时可用这层关系（Imane 安抚 12-07）"
+  },
+  {
+   "match": "imanelachis：样品戒指周五已到",
+   "note": "⏳ Imane 很开心确认明天拍摄（12-07 14:36），提议加 WhatsApp（+39 333 413 1455）直接把 Reel 发来审稿——定一下是否转 WhatsApp 对接，回复她（Imane WhatsApp 12-07）"
+  },
+  {
+   "match": "报价评估 ×1（Influverse",
+   "note": "⏳ Mailsuite 12-07 提醒：Influverse 线程被对方重新打开（发出 7 天后），对方仍活跃——Fabion $5,000 / hackwithantonio 的决策别拖（Influverse revival 12-07）"
+  },
+  {
+   "match": "Kalman Dong：更新脚本今早已到",
+   "note": "⏳ Cecilia 今早（12-07 10:24）催 Kalman 尽早交视频：下周是圣诞 campaign pre-launch 主推期、需赶品牌审核排期——继续跟紧首版 draft（12/8）与 12/11 上线（Kalman 催交 12-07）"
+  },
+  {
+   "match": "Nikias Molina（YCA Yama）",
+   "note": "⏳ Cecilia 12-07 11:06 催 Yama 尽快发签约详细信息——合同卡在对方信息上，继续催办（Nikias 签约信息 12-07）"
+  },
+  {
+   "match": "DailyTested（CES 2027 thread）",
+   "note": "⏳ DailyTested 已收到合同（12-07 15:33）：回复会审阅后签回，继续等签回，若明天仍无动静再催（DailyTested 签回 12-07）"
+  },
+  {
+   "match": "AI Future 二次催回复",
+   "done": true,
+   "note": "⏳ Chloe 已还价（12-07 16:09）：dedicated 长视频还 $1,300（对方报 $2,000），投放权缩到 1 个月 + description link，目标上线 12 月–1 月，已附 content brief，等对方回复（AI Future 还价 12-07）"
+  },
+  {
+   "match": "AI Future 二次催回复",
+   "note": "⏳ AI Future 还价回来（12-07 16:26）：$2,000 是标准价、$1,300 不覆盖制作成本，但预算加到 $1,500 就愿意推进——决策：接 $1,500、坚持 $1,300、或放弃（AI Future 二次还价 12-07）"
+  },
+  {
+   "match": "AI Future 二次催回复",
+   "done": true,
+   "note": "⏳ Chloe 已回复（12-07 16:35）：按 $1,500 口径提交品牌团队审核，并追加请对方提供后台受众数据（demographics/top geo/年龄性别）随提案一并送审（12-07 16:38），等品牌审批与对方数据（AI Future 送审 12-07）"
+  },
+  {
+   "match": "Kit Betts-Masters 修改版视频已回",
+   "done": true,
+   "note": "⏳ 视频已通过放行（12-07 18:34 Cecilia 确认 approved）：折扣码 Kitbetts + 追踪链接已发给 Kit，要求 10 小时后、17 小时内上线（今晚到明早窗口），待上线确认（Kit 放行 12-07）"
+  },
+  {
+   "match": "Ekaterine Tughushi",
+   "note": "⏳ 第三次催款（12-07 18:15，引用链里已是第三次问付款时间），当晚已处理，见下条（Ekaterine 三催 12-07）"
+  },
+  {
+   "match": "Ekaterine Tughushi",
+   "done": true,
+   "note": "⏳ Cecilia 已给明确付款承诺（12-07 18:26）：财务流程在走，最晚下周完成、顺利本周内打款；Ekaterine 18:33 已确认收款账户信息无误（Bank of Georgia，中转 Citibank），待财务实际打款后同步水单（Ekaterine 付款承诺 12-07）"
+  },
+  {
+   "match": "Astral Tech 周一死线到",
+   "done": true,
+   "note": "⏳ 还价邮件已被打开，Blake 18:19 已回复还价（详见同日报价条目），无需换渠道触达（Astral Tech 开信 12-07）"
+  },
+  {
+   "match": "HelloVSTV（Vahagn）：脚本已到待审",
+   "note": "⏳ Cecilia 已回复 Vahagn（12-07 18:36）：不要求加时长或录 Zoom 演示，只在原时长内把内容配比调成 50% Ring / 50% Desktop App（Ring 介绍压缩，Desktop 用屏幕录制或 B-roll 展示 notes/transcripts 同步整理）——等 Vahagn 回复是否接受（HelloVSTV 配比调整 12-07）"
+  },
+  {
+   "match": "AI Future 二次催回复",
+   "note": "⏳ AI Future 已回传后台受众数据（12-07 18:49）：地区 US 29.5% / CA 16.1% / IN 14% / IT 9.5% / IL 5% / UK 5%；年龄 25–34 占 42.3%、18–24 16.4%、35–44 18.5%；男性 68.5%——数据齐全，随 $1,500 提案一并提交品牌团队即可（AI Future 受众数据 12-07）"
+  },
+  {
+   "match": "报价评估 ×1（Blake 还价 TA Tech Tips",
+   "done": true,
+   "note": "⏳ Blake 让到底价：Nick（TA Tech Tips）$4,250 + Astral $2,000，Chloe 已提交品牌方二次审批（12-07 晚），等批复后回 Blake（Blake 底价 12-07）"
+  },
+  {
+   "match": "TA Tech Tips（Blake / The Gold Studios）",
+   "done": true,
+   "note": "⏳ 决策已落地：对方从 $4,500 让到 $4,250（底价），已提交品牌方审批（TA Tech Tips 12-07）"
+  },
+  {
+   "match": "Astral Tech 周一死线到",
+   "note": "⏳ Blake 晚间回信给底价（Nick $4,250 / Astral $2,000），我方已提交品牌方审批，等批复（Astral Tech 进展 12-07）"
+  },
+  {
+   "match": "Kit Betts-Masters 修改版视频已回",
+   "done": true,
+   "note": "⏳ 终版审核通过、已放行（12-07 18:34 Cecilia）：给折扣码 Kitbetts + 链接 c2go.cc/r/xUy3Y9，要求 10 小时后（17 小时窗口内）上线（Kit 放行 12-07）"
+  },
+  {
+   "match": "Ekaterine Tughushi",
+   "done": true,
+   "note": "⏳ Cecilia 已回复承诺付款（最晚下周、顺利本周内，12-07 18:26），Ekaterine 回 💖 接受——跟进财务实际打款（Ekaterine 12-07）"
+  },
+  {
+   "match": "AI Future 二次催回复",
+   "note": "⏳ 受众数据已到（12-07 晚）：US 29.5% / CA 16.1% / IN 14% / IT 9.5%；25–34 占 42.3%；男 68.5%——可连同报价提交品牌方（AI Future 数据 12-07）"
+  },
+  {
+   "match": "HelloVSTV（Vahagn）：脚本已到待审",
+   "note": "⏳ Cecilia 已回复修改意见（12-07 18:36）：不加时长、只调比例，Ring 部分压缩、Desktop App 加到 50%，等 Vahagn 确认（HelloVSTV 反馈 12-07）"
+  },
+  {
+   "match": "NFT TIGERS SPOTON 二搭成交",
+   "note": "⏳ 条款已提交品牌方审批，Chino 确认配合、后续经 Chloe CC Ariel/Cecilia（NFT Tigers 12-07）"
+  },
+  {
+   "match": "Under 3 Minute Reviews（Nathan Begnaud）确认合作",
+   "note": "⏳ 合同已发出（12-07 18:04 Cecilia），等签回后寄样（Nathan 合同 12-07）"
+  },
+  {
+   "match": "deskculture（Denis，斯洛文尼亚）接受 €300 成交条款",
+   "note": "⏳ Denis 已签回合同（12-07），待我方会签寄回；颜色确认是 LUX（deskculture 签回 12-07）"
+  },
+  {
+   "match": "Denis 第二封信追加",
+   "note": "⏳ 颜色更正为 LUX（他笔误写成 Luc），寄样按 LUX 确认库存（deskculture 颜色 12-07）"
+  },
+  {
+   "match": "报价评估 ×1（Tech Dad",
+   "note": "⏳ Ensar 已报单条对比片 $3,700（从 $4,000 让步）并加码送权益，催锁 1 月 slot——见今日新报价条目（Tech Dad 报价 12-07）"
+  },
+  {
+   "match": "报价评估 ×1（TechlnBlack",
+   "note": "⏳ Chloe 已回 Tad（12-07 18:52）：先把 CES 话题引向 Vocci Slot 1 integration，内部确认品牌侧 CES 名额后再答复组团报价（TechlnBlack CES 12-07）"
+  },
+  {
+   "match": "TechlnBlack 回程物流异常",
+   "note": "⏳ Chloe 已回 Tad（12-07 18:52）：包裹已到英国、预计后天开始本地派送，已同步给他，继续跟踪到仓（TechlnBlack 物流回复 12-07）"
+  },
+  {
+   "match": "TechlnBlack 回程物流异常",
+   "note": "⏳ Tad 确认收到（12-08 03:07，回 'Perfect, thank you!'）——物流信息已同步完毕，等包裹到仓确认后归档；CES Slot 1 的事仍等品牌侧名额确认（TechlnBlack ack 12-08）"
+  },
+  {
+   "match": "Tochi Buildz 报价",
+   "note": "⏳ Chloe 已还价 $1,000（12-07 19:55：60–90s integration、投放权缩到 1 个月、目标 12 月上线）；Tochi 20:57 回：坚持 $2,500（纯 integration）/ $3,000（含 1 个月 Meta+Google 投放），明说 $1,000 是上限就放弃——决策更新为：接 $2,500/$3,000 或放弃（Tochi Buildz 还价 12-07）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ Naseem 接受 $1,200 还价（12-07 22:45 CST），但提两个条件：upfront 预付 + 签合同——确认付款条款可接受后尽快发合同，别凉了他的成交热度（Naseem Speach 接受 12-07）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ Chloe 已回复 upfront 不可行（12-07 22:52），给出标准 50/50 口径：50% 视频草稿过审 + 50% 上线后 30 天内（Naseem Speach 付款条款 12-07）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ Naseem 还价付款条款（12-07 22:53）：接受 50/50 结构，但第二笔要求上线后 7 天内付（我方标准是 30 天）——决策：接 7 天版还是坚持 30 天，定了就发合同，别拖（Naseem Speach 付款还价 12-07）"
+  },
+  {
+   "match": "Under 3 Minute Reviews（Nathan Begnaud）确认合作",
+   "note": "⏳ Nathan 已审完合同、条款无问题（12-07 23:23）：目标 12/20 前发布，但请求必要时弹性到 12/31（留足寄样、测试、审批时间）——先回复确认截止日期口径，他签回后即安排寄样（Nathan 截止弹性 12-07）"
+  },
+  {
+   "match": "Steven Divish（Vlada 代回",
+   "note": "⏳ Vlada 还价回来（12-08 01:17 到）：不接 $3,200，提议 $3,000 中间价但交付缩为 1 条 YT Shorts 独家竖版视频、不跨发 4 平台——见 12-08 新条目，待你定口径（Steven Divish 还价 12-08）"
+  },
+  {
+   "match": "HelloVSTV（Vahagn）：脚本已到待审",
+   "note": "⏳ Vahagn 已交修改版脚本（12-08 01:28）：按 12-07 配比反馈重做，Ring 压缩 + Desktop 占约一半——见 12-08 新条目，尽快确认放行（HelloVSTV 修改版 12-08）"
+  },
+  {
+   "match": "sourcewithjordan（Jordan Lewis，美国 TX）",
+   "note": "⏳ Jordan 未直接签回，提出 4 处合同修改（12-08 07:03），改完即签——见 12-08 新条目（sourcewithjordan redlines 12-08）"
+  },
+  {
+   "match": "报价评估 ×1（Tech Dad 还价落地",
+   "note": "⏳ Chloe 已还价（12-07 23:12）：dedicated 对比视频还 $2,500（对方 $3,700），表态会推动品牌团队审批促成，等 Ensar 回复（Tech Dad 还价 12-07）"
+  },
+  {
+   "match": "报价评估 ×1（Influverse",
+   "note": "⏳ Chloe 已回复 Raye（12-07 23:04）：预算紧，请 hackwithantonio 以 $700 试单（1 IG Reel + 跨发 TikTok/YT Shorts 等），等 agency 回复（Influverse 还价 12-07）"
+  },
+  {
+   "match": "LE Fizz Agency（Rachel / LK）求 Q1 再合作",
+   "done": true,
+   "note": "⏳ Chloe 已回复 LK（12-07 23:22）：roster 暂无匹配人选，已告知优先 niche（tech / ADHD 相关创作者等），等对方按新方向再推人（Flowtica 回复 12-07）"
+  }
  ],
  "2026-12-06": [
-  {"match":"deskculture（Denis，斯洛文尼亚）接受 €300", "done":true, "note":"⏳ Cecilia 已发出合同（12-07 13:41）：答复付款走 Wire Transfer，并请 Denis 提供 TikTok/YouTube 链接，等签回后安排寄样（deskculture 合同 12-07）"},
-  {"match":"⏳ Denis 第二封信追加", "done":true, "note":"⏳ 颜色问题已回问（12-07 13:41 Cecilia 在合同邮件里请 Denis 说明 Luc 是哪个颜色），等对方回复后确认颜色库存（deskculture 颜色 12-07）"},
-  {"match":"⏳ Denis 第二封信追加", "note":"⏳ 颜色已澄清：Denis 12-07 19:00 来信说明 Luc 是笔误，指定 LUX 色，确认 LUX 库存后随寄样安排（deskculture LUX 12-07）"},
-  {"match":"deskculture（Denis，斯洛文尼亚）接受 €300", "note":"⏳ Denis 已签回合同（12-07 19:00），请我方会签后回传一份给他存档——今天会签回传 + 确认 LUX 色库存后即可安排寄样（deskculture 签回 12-07）"},
-  {"match":"HelloVSTV：已发出 creative brief", "done":true, "note":"⏳ 脚本已到（12-05 晚 Vahagn 来信），但对方对 brief 不满并要求按原脚本放行，以同日 🔴 新条目为准（HelloVSTV 12-06）"},
-  {"match":"老线索复活：Mariam", "note":"⏳ This is Tech Today 也打开了我方一个月前的 pitch（Mailsuite 12-06 下午 revival 通知），可一并趁热跟进（This is Tech Today）"},
-  {"match":"老线索复活：Mariam", "note":"⏳ samifly_ 也打开了我方 6 天前的 pitch（Mailsuite 12-06 晚 revival 通知），可一并趁热跟进（samifly_）"},
-  {"match":"Under 3 Minute Reviews（Nathan Begnaud）确认合作", "note":"⏳ Cecilia 再催 Nathan（12-07 15:41）：要尽快回寄样详细信息（地址+联系方式），合作已批、$300 条款确认，寄样越快越能赶上 12 月发布窗口（Nathan 催寄样 12-07）"},
-  {"match":"Under 3 Minute Reviews（Nathan Begnaud）确认合作", "note":"⏳ Cecilia 已发出合同（12-07 17:04）：请 Nathan 查收签署，等他签回后安排寄样（Nathan 合同 12-07）"},
-  {"match":"Yeison Ospina（英国 tech reviewer", "done":true, "note":"⏳ Chloe 已回复（12-07 16:02）：请他先报 Option 1 期望价格再对齐预算；确认戒指可寄英国；Halliday G2 Q4 名额已满无法安排（已婉拒并说明）；已附 brief，等他报价（Yeison Ospina 12-07）"},
-  {"match":"Yeison Ospina（英国 tech reviewer", "note":"⏳ Yeison 回信（12-08 05:13）不肯先报价，要我方先亮 Option 1 预算（投放权单列），另立内容自主权 + 广告剪辑/testimonial 需他批准两条底线——见 12-08 新条目，待你定口径（Yeison Ospina 回信 12-08）"},
-  {"match":"Flowtica（Ariel Fan）", "done":true, "note":"⏳ Chloe 已读该知会邮件（12-07 16:44 前）：Flowtica 群线程已查收，暂无后续动作（Flowtica 已读 12-07）"},
-  {"match":"techunboxingreviews", "note":"⏳ Chloe 已回 Anne（12-07 20:19）：上线前提供追踪链接+折扣码；明确拒绝 TinyURL/Bitly 转链（会破坏归因链）；draft/标题/封面已提交内部审核，审完即回（techunboxingreviews 12-07）"},
-  {"match":"Marlipiegos Gaming", "note":"⏳ Chloe 已还 $300（12-07 晚：短视频包 IG Reel + 跨发 TT/YT Shorts + bio link 30 天 + organic + 投放权缩到 1 个月）；Marlipiegos 还价回来（12-08 07:03）：愿从 $800 降到 $750，与我方 $300 差距仍大——决策：接 $750、再还 $400–500、或坚持 $300 放弃（Marlipiegos 还价 12-08）"}
+  {
+   "match": "deskculture（Denis，斯洛文尼亚）接受 €300",
+   "done": true,
+   "note": "⏳ Cecilia 已发出合同（12-07 13:41）：答复付款走 Wire Transfer，并请 Denis 提供 TikTok/YouTube 链接，等签回后安排寄样（deskculture 合同 12-07）"
+  },
+  {
+   "match": "⏳ Denis 第二封信追加",
+   "done": true,
+   "note": "⏳ 颜色问题已回问（12-07 13:41 Cecilia 在合同邮件里请 Denis 说明 Luc 是哪个颜色），等对方回复后确认颜色库存（deskculture 颜色 12-07）"
+  },
+  {
+   "match": "⏳ Denis 第二封信追加",
+   "note": "⏳ 颜色已澄清：Denis 12-07 19:00 来信说明 Luc 是笔误，指定 LUX 色，确认 LUX 库存后随寄样安排（deskculture LUX 12-07）"
+  },
+  {
+   "match": "deskculture（Denis，斯洛文尼亚）接受 €300",
+   "note": "⏳ Denis 已签回合同（12-07 19:00），请我方会签后回传一份给他存档——今天会签回传 + 确认 LUX 色库存后即可安排寄样（deskculture 签回 12-07）"
+  },
+  {
+   "match": "HelloVSTV：已发出 creative brief",
+   "done": true,
+   "note": "⏳ 脚本已到（12-05 晚 Vahagn 来信），但对方对 brief 不满并要求按原脚本放行，以同日 🔴 新条目为准（HelloVSTV 12-06）"
+  },
+  {
+   "match": "老线索复活：Mariam",
+   "note": "⏳ This is Tech Today 也打开了我方一个月前的 pitch（Mailsuite 12-06 下午 revival 通知），可一并趁热跟进（This is Tech Today）"
+  },
+  {
+   "match": "老线索复活：Mariam",
+   "note": "⏳ samifly_ 也打开了我方 6 天前的 pitch（Mailsuite 12-06 晚 revival 通知），可一并趁热跟进（samifly_）"
+  },
+  {
+   "match": "Under 3 Minute Reviews（Nathan Begnaud）确认合作",
+   "note": "⏳ Cecilia 再催 Nathan（12-07 15:41）：要尽快回寄样详细信息（地址+联系方式），合作已批、$300 条款确认，寄样越快越能赶上 12 月发布窗口（Nathan 催寄样 12-07）"
+  },
+  {
+   "match": "Under 3 Minute Reviews（Nathan Begnaud）确认合作",
+   "note": "⏳ Cecilia 已发出合同（12-07 17:04）：请 Nathan 查收签署，等他签回后安排寄样（Nathan 合同 12-07）"
+  },
+  {
+   "match": "Yeison Ospina（英国 tech reviewer",
+   "done": true,
+   "note": "⏳ Chloe 已回复（12-07 16:02）：请他先报 Option 1 期望价格再对齐预算；确认戒指可寄英国；Halliday G2 Q4 名额已满无法安排（已婉拒并说明）；已附 brief，等他报价（Yeison Ospina 12-07）"
+  },
+  {
+   "match": "Yeison Ospina（英国 tech reviewer",
+   "note": "⏳ Yeison 回信（12-08 05:13）不肯先报价，要我方先亮 Option 1 预算（投放权单列），另立内容自主权 + 广告剪辑/testimonial 需他批准两条底线——见 12-08 新条目，待你定口径（Yeison Ospina 回信 12-08）"
+  },
+  {
+   "match": "Flowtica（Ariel Fan）",
+   "done": true,
+   "note": "⏳ Chloe 已读该知会邮件（12-07 16:44 前）：Flowtica 群线程已查收，暂无后续动作（Flowtica 已读 12-07）"
+  },
+  {
+   "match": "techunboxingreviews",
+   "note": "⏳ Chloe 已回 Anne（12-07 20:19）：上线前提供追踪链接+折扣码；明确拒绝 TinyURL/Bitly 转链（会破坏归因链）；draft/标题/封面已提交内部审核，审完即回（techunboxingreviews 12-07）"
+  },
+  {
+   "match": "Marlipiegos Gaming",
+   "note": "⏳ Chloe 已还 $300（12-07 晚：短视频包 IG Reel + 跨发 TT/YT Shorts + bio link 30 天 + organic + 投放权缩到 1 个月）；Marlipiegos 还价回来（12-08 07:03）：愿从 $800 降到 $750，与我方 $300 差距仍大——决策：接 $750、再还 $400–500、或坚持 $300 放弃（Marlipiegos 还价 12-08）"
+  }
  ],
  "2026-12-03": [
-  {"match":"Tausif Hussain", "done":true, "note":"⏳ 已回复对方，等回应（Tausif Hussain）"},
-  {"match":"jerw.in", "note":"⏳ Jerwin 量了指围 64–65mm（约 US size 11），签合同前请按尺码表确认再寄样——回复确认（jerw.in）"},
-  {"match":"jerw.in", "note":"⏳ 12/5 Jerwin 回信：合同署名写错（写成他邻居 Asbjørn Lindholm Hansen），需重发更正合同，并要求戒指 12/11 前寄到——以 12-05 新条目为准（jerw.in 12-05）"},
-  {"match":"Tech Talk With Jeremy", "done":true, "note":"⏳ 对方婉拒：正在跟 Plaud 谈，不愿降到品牌预算——存档（Tech Talk With Jeremy）"},
-  {"match":"Daniel | Tech & Data", "note":"⏳ 对方补充条款：3 个月投放权＝视频费 +30%；不做 whitelisting/ad code，可单独付费买断成片文件供品牌账号自投；频道数据 41K 均播、59% 美英德加、ER 3.8–6.2%（Daniel | Tech & Data）"},
-  {"match":"lukemiani", "note":"⏳ Shane 12/4 再次致歉，会持续催 Luke 交视频标题和 raw files，仍无实料——继续等（lukemiani）"},
-  {"match":"NewMan DIY", "note":"⏳ 对方接受 $1,000 回头客价，二搭成交，以 12-05 新条目为准（NewMan DIY）"},
-  {"match":"ItsDesmond", "note":"⏳ Chloe 已还价（12-04 晚）：提议二搭 Stream vs Vocci 对比视频并争取回头客价，Stream 样品 US 8 拍完退回、运费我方出，等回复（ItsDesmond）"},
-  {"match":"Tech Dad", "note":"⏳ Chloe 已回复（12-04 晚）：锁定 1 月档期，提议 Stream vs Vocci 对比视频二搭，等对方报价（Tech Dad）"},
-  {"match":"Tech Dad", "note":"⏳ 报价已到（12-06 晚 Ensar 来信）：dedicated 现价 $4,000，$2,000 对比视频不接，提议 3 条/6 个月打包换单价，明细见 12-06 新条目（Tech Dad 12-06）"},
-  {"match":"cyber_sasha_", "done":true, "note":"⏳ Chloe 已婉拒（12-04 晚）：Vocci 样品缺货、campaign 暂停，补货后再合作（cyber_sasha_）"}
+  {
+   "match": "Tausif Hussain",
+   "done": true,
+   "note": "⏳ 已回复对方，等回应（Tausif Hussain）"
+  },
+  {
+   "match": "jerw.in",
+   "note": "⏳ Jerwin 量了指围 64–65mm（约 US size 11），签合同前请按尺码表确认再寄样——回复确认（jerw.in）"
+  },
+  {
+   "match": "jerw.in",
+   "note": "⏳ 12/5 Jerwin 回信：合同署名写错（写成他邻居 Asbjørn Lindholm Hansen），需重发更正合同，并要求戒指 12/11 前寄到——以 12-05 新条目为准（jerw.in 12-05）"
+  },
+  {
+   "match": "Tech Talk With Jeremy",
+   "done": true,
+   "note": "⏳ 对方婉拒：正在跟 Plaud 谈，不愿降到品牌预算——存档（Tech Talk With Jeremy）"
+  },
+  {
+   "match": "Daniel | Tech & Data",
+   "note": "⏳ 对方补充条款：3 个月投放权＝视频费 +30%；不做 whitelisting/ad code，可单独付费买断成片文件供品牌账号自投；频道数据 41K 均播、59% 美英德加、ER 3.8–6.2%（Daniel | Tech & Data）"
+  },
+  {
+   "match": "lukemiani",
+   "note": "⏳ Shane 12/4 再次致歉，会持续催 Luke 交视频标题和 raw files，仍无实料——继续等（lukemiani）"
+  },
+  {
+   "match": "NewMan DIY",
+   "note": "⏳ 对方接受 $1,000 回头客价，二搭成交，以 12-05 新条目为准（NewMan DIY）"
+  },
+  {
+   "match": "ItsDesmond",
+   "note": "⏳ Chloe 已还价（12-04 晚）：提议二搭 Stream vs Vocci 对比视频并争取回头客价，Stream 样品 US 8 拍完退回、运费我方出，等回复（ItsDesmond）"
+  },
+  {
+   "match": "Tech Dad",
+   "note": "⏳ Chloe 已回复（12-04 晚）：锁定 1 月档期，提议 Stream vs Vocci 对比视频二搭，等对方报价（Tech Dad）"
+  },
+  {
+   "match": "Tech Dad",
+   "note": "⏳ 报价已到（12-06 晚 Ensar 来信）：dedicated 现价 $4,000，$2,000 对比视频不接，提议 3 条/6 个月打包换单价，明细见 12-06 新条目（Tech Dad 12-06）"
+  },
+  {
+   "match": "cyber_sasha_",
+   "done": true,
+   "note": "⏳ Chloe 已婉拒（12-04 晚）：Vocci 样品缺货、campaign 暂停，补货后再合作（cyber_sasha_）"
+  }
  ],
  "2026-12-04": [
-  {"match":"A Designer's Life（Dee）", "note":"⏳ 首笔 $75 付款已完成（Cecilia 12-08 11:10 发出付款水单，按 CAD 支付），邮件同步催 Dee 今天交第二条视频审核——见 12-08 新条目，跟进视频回传（A Designer's Life 付款完成 12-08）"},
-  {"match":"imanelachis：Cecilia 已回复", "note":"⏳ Cecilia 12/6 晚催 Imane 交片：下周是圣诞 campaign pre-launch 主推期、时间线极紧，需赶在品牌审核排期前拿到成片——继续跟紧催片（Imane 催片 12-06）"},
-  {"match":"imanelachis：Cecilia 已回复", "note":"⏳ Cecilia 今早（12-07 10:24）再次催 Imane 回复交片进度，圣诞预审排期紧，继续跟紧（Imane 催片 12-07）"},
-  {"match":"imanelachis：Cecilia 已回复", "note":"⏳ Imane 已回复（12-07 14:03）：包裹周五已到，她确认 12/8 拍摄、12/9–10 交 Reel，以 12-07 新条目为准（Imane 交片 12-07）"},
-  {"match":"wordswithruss", "note":"⏳ Adam 今日再次跟进 1 月 campaign（wordswithruss）"},
-  {"match":"techunboxingreviews", "done":true, "note":"⏳ 更新版视频 draft 已到（12-06 凌晨 Anne 来信，youtu.be/iamLX2azm2g），以 12-06 新条目为准（techunboxingreviews 12-06）"},
-  {"match":"techunboxingreviews", "note":"⏳ Team Daniel 回了个 ❤️ reaction，更新版视频仍未到（techunboxingreviews）"},
-  {"match":"DailyTested：样品包裹跟进中", "note":"⏳ 包裹已送达，Cecilia 催今/明天交更新脚本、12/8 交首版 draft、目标 12/12 上线，对方回 ❤️（DailyTested）"},
-  {"match":"DailyTested：样品包裹跟进中", "done":true, "note":"⏳ 创作者确认戒指已收到（DailyTested 12-07 23:27），下一步等他交修改版脚本 + 12/8 首版 draft、目标 12/12 上线（DailyTested 收货确认 12-07）"},
-  {"match":"DailyTested：样品包裹跟进中", "note":"⏳ Cecilia 今早（12-07 10:30）再催 DailyTested：查收包裹并尽快交修改版脚本，时间线紧（首版 draft 12/8、上线 12/12），继续跟紧（DailyTested 催脚本 12-07）"},
-  {"match":"IoT Forge 确认 Option 2", "note":"⏳ 对方要求先发 sizing kit、12 月中前寄样；计划 1/6 拍摄、1/12 上线（若 12h 内反馈可提前到 1/9）（IoT Forge）"},
-  {"match":"Able And His Table：包裹派送异常", "note":"⏳ 快递今日再次派送中；Bob 已交更新脚本、Cecilia 已把修改版发回，等他确认开拍（Able And His Table）"},
-  {"match":"Able And His Table：包裹派送异常", "note":"⏳ Bob 确认：修改版脚本已收到，样品一到就开拍（Able And His Table 确认开拍）"},
-  {"match":"Able And His Table：包裹派送异常", "note":"⏳ Cecilia 今早（12-07 10:52）再发 YunExpress 追踪链接问 Bob 是否收到货、状态如何，包裹仍疑似未妥投——继续盯紧，别影响开拍（Able And His Table 催件 12-07）"},
-  {"match":"Gyges Labs（Influenzify Media", "note":"⏳ Cecilia 12-07 11:02 再催 Rihan 尽快发详细签约信息（asap），合同仍未推进——继续催办（Gyges/Influenzify 催办 12-07）"},
-  {"match":"Gyges Labs（Influenzify Media", "note":"⏳ Rihan 12-07 11:09 已重发完整签约信息（Legal: Influenzify Media，地址 R1 Gulshan Nagar, Jogeshwari West, Mumbai 400102, India，电话 +91 7992049852，邮箱 influenzify.media@gmail.com），信息齐了——合同可起草发出（Gyges/Influenzify 信息齐 12-07）"},
-  {"match":"Gyges Labs（Influenzify Media", "note":"⏳ Rihan 11:11 又重发一遍同样的签约信息，语气略不耐烦（'Didn't you review my previous email?'）——信息无新增，尽快把合同起草发出去，别让他第三次催（Gyges/Influenzify 二次重发 12-07）"},
-  {"match":"Gyges Labs（Influenzify Media", "note":"⏳ Cecilia 12-07 12:01 已把合同发给 Rihan（Influenzify Media），并为重复索要信息致歉——等他签回（Gyges/Influenzify 合同已发 12-07）"},
-  {"match":"DailyTested（CES 2027 thread）", "done":true, "note":"⏳ 合同已发出（Cecilia 12-07 14:22）：请对方查收签署，戒指尺码不变无需重新寄样——等签回（DailyTested CES 合同 12-07）"},
-  {"match":"Maria Avezov：Ariel 已发询价", "note":"⏳ 对方已报价 $1,250 打包（含 3 个月投放权），unlimited whitelisting 另加 $500，明细见新条目（Maria Avezov）"},
- {"match":"Maria Avezov 报价（今晚 21:08 到）", "note":"⏳ Chloe 已还价（12-07 17:53）：品牌预算紧，初始打包还 $800，并说明付费投放走 Vocci 官方账号、广告费品牌全包（Maria Avezov 还价 12-07）"},
- {"match":"Maria Avezov 报价（今晚 21:08 到）", "note":"⏳ Maria 反报价 $1,000（12-07 20:20 到）：愿按 $1,000 接初始打包（原报 $1,250），确认一天内出脚本、本周可拍、保 12 月上线，接的话让直接发合同——决策：接 $1,000、坚持 $800、或放弃（Maria Avezov 反报价 12-07）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Blake 最新：费用获批即可推进，但 link in bio 两位创作者都缩到 7 天、organic usage 缩到 1 个月，催问 Vocci 审批时效（Blake/Astral Tech）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ 已回谈条款（organic 随 paid 定 1 个月、bio link 争取保 30 天），Blake 接受，但周一前必须给确定答复+两位 creator 合同，等 Vocci 审批别拖过周一（Blake/Astral Tech 周一死线）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ 还价口径：TA Tech Tips $5,500 + Astral Tech $2,500（合计 $8,000），Blake 已带去找创作者，等 Vocci 周一审批（Blake/Astral Tech 还价）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Chloe 二次还价（12-05 22:21）：品牌预算收紧，ta.techtips 砍掉 TikTok/YT Shorts 跨发只做 IG、压到 $3,000；astraltechs 压到 $2,000（合计 $5,000），等 Blake 回应（Blake/Astral Tech 还价 12-05）"},
-  {"match":"Astral Tech 报价（Blake）", "note":"⏳ Mailsuite 12-06 晚提醒：发给 Blake 等 3 人的二次还价邮件尚未被打开，周一死线（确定答复+两位 creator 合同）在即——明早若仍未开信，换渠道触达 Blake（Blake/Astral Tech 未开信）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ 对方确认用 email 沟通即可，再次催发合同（Naseem Speach）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ 对方接受 Plaud vs Vocci dedicated 对比视频方向（客观中立、不踩竞品、自然突出 Vocci Ring 优势）——合同发出后同步对比视频 brief（Naseem Speach 对比方向）"},
-  {"match":"asherintech", "note":"⏳ 对方回 'Great, thank you!' 确认转交；Chloe 已承诺跟进 Link 的 BodyPark 细节，待落实（asherintech）"},
-  {"match":"cross.novia（Abby", "note":"⏳ Cameron 12/4 二次催问 $8,000 报价进展（Happy Friday! Any movement on this?），CC Zoe/Ariel/Cecilia，等报价口径（cross.novia）"},
-  {"match":"NFT TIGERS SPOTON｜接受 $3,500", "note":"⏳ 已按二搭新口径 $1,000 成交（对比长视频 + 1 个月投放权），以 12-05 新条目为准（NFT TIGERS）"},
-  {"match":"JuanBagnell", "note":"⏳ 三位创作者全部确认接受报价，明细转 12-05 新条目（JuanBagnell）"},
-  {"match":"Bane Tech（Josh Bane）", "done":true, "note":"⏳ Chloe 已婉拒：品牌不接受预付款，本次不推进（Bane Tech）"},
-  {"match":"Bane Tech（Josh Bane）", "note":"⏳ 对方被婉拒后主动回来让步（12-08 04:50）：取消预付、降报 $750 后付款——见 12-08 新条目，待你定口径（Bane Tech 复活 12-08）"},
-  {"match":"Will Hall", "done":true, "note":"⏳ 对方 12/4 晚致歉退出：最后 YouTube slot 被其他品牌占掉，合作告吹（我方已发 $1,500 成交确认在前），名单标失效（Will Hall 退出）"},
-  {"match":"wearetheizzys", "note":"⏳ Chloe 已回复（12-04 晚）：再向品牌团队推进敲定，finalize 后发合同/brief（wearetheizzys）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ Chloe 已回复（12-04 晚）：提交品牌最终审批，并提议 Plaud vs Vocci dedicated 对比视频方向，等对方回应（Naseem Speach 12-05）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ 对方确认接受 Plaud vs Vocci dedicated 对比视频方向（客观中立、不踩竞品、自然突出 Vocci Ring 优势）——合同发出后同步对比视频 brief（Naseem Speach 对比方向）"},
-  {"match":"Nikias Molina：接受 $4,000", "done":true, "note":"⏳ 双方已确认最终条款（Yama 12/5 回信 all looks good），明细转 12-05 新条目（Nikias Molina 12-05）"},
-  {"match":"Kalman Dong：包裹已到", "note":"⏳ Kalman 已交更新脚本（12/5 上午到，含 Vocci Desktop 演示），首版 draft 仍按 12/8，以 12-05 新条目为准（Kalman Dong 12-05）"},
-  {"match":"deskculture（Denis）", "note":"⏳ Chloe 已回复（12-04 晚）：会向品牌争取 €300 包（含 1 个月投放权），有进展再同步（deskculture）"},
-  {"match":"deskculture（Denis）", "done":true, "note":"⏳ Chloe 已发最终成交确认（12-05 18:03）：€300 = IG Reel + TikTok/YT Shorts 跨发 + bio link 30 天 + organic + 1 个月付费投放权，等对方确认后推进合同与寄样（deskculture 成交）"},
-  {"match":"IoT Forge 确认 Option 2", "note":"⏳ Chloe 已还价（12-04 晚）：Slot 1 integration 压到 $1,000、投放权缩到 1 个月、戒指送对方自留，等回应（IoT Forge 还价）"},
-  {"match":"IoT Forge 确认 Option 2", "note":"⏳ 对方还价（12/5 中午到）：$1,200 含 1 个月投放权，或 $1,000 纯 organic 无投放权，明细见 12-05 新条目（IoT Forge 还价 12-05）"},
-  {"match":"Spencer Scott Pugh｜comparative", "note":"⏳ Chloe 已回复（12-04 晚）：提议二搭 Stream vs Vocci 对比视频，Stream 样品 US 8 拍完退回、运费我方出，等报价（Spencer Scott Pugh 二搭）"},
-  {"match":"Tool Review（Farhan Sheikh）", "done":true, "note":"⏳ 修改版脚本已到（12/5 Farhan 回信），他随后发视频 draft——以 12-05 新条目为准（Farhan Sheikh 12-05）"},
-  {"match":"Michael Tobin V3：先回", "note":"⏳ Mailsuite 提醒：发给 Ori 的「内部审核中」邮件尚未被打开，确认送达或换渠道触达（Michael Tobin）"},
-  {"match":"Michael Tobin V3：先回", "note":"⏳ Mailsuite 二次提醒（12/5）：邮件仍未被 Ori 打开，建议换渠道直接触达（短信/电话/备用邮箱）（Michael Tobin 二次提醒）"},
-  {"match":"Michael Tobin V3：先回", "note":"⏳ Mailsuite 三次提醒（12/6）：发给 Ori 的邮件仍未被打开，尽快换渠道触达，别卡在审稿确认上（Michael Tobin 三次提醒）"},
-  {"match":"Maria Avezov 报价（今晚 21:08 到）", "done":true, "note":"⏳ 已定口径（12-07 20:24）：接受 Maria $1,000 反报价，提交品牌审批（Maria Avezov 接受 12-07）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ Chloe 还价（12-07 20:21）：Q4 合作多、预算紧，请 Naseem 以 $1,200 成交（原接受 $1,500），等对方回复（Naseem Speach 还价 12-07）"},
-  {"match":"新回复待读", "note":"⏳ Chloe 已跟进 Silenced Tech（12-07 19:44）：催问 1 月排期更新，等回复（Silenced Tech 12-07）"},
-  {"match":"Naseem Speach：确认接受", "note":"⏳ 价已谈到 $1,200（Naseem 12-07 23:45 接受，原 $1,500），但卡在付款条款：他先要 upfront、又改口问 50% 过审 + 50% 上线后 7 天，Chloe 两度回复（22:51 / 22:59）坚持标准 50/50（draft 过审 50% + 上线后 30 天内 50%）、无 upfront——等他接受条款后出合同（Naseem 付款条款 12-07）"},
-  {"match":"Michael Tobin V3：先回", "note":"⏳ Chloe 已直接催 Michael 本人（12-07 23:50）：请尽快交视频 draft 保 launch 排期，等回复（Michael Tobin 催片 12-07）"}
+  {
+   "match": "A Designer's Life（Dee）",
+   "note": "⏳ 首笔 $75 付款已完成（Cecilia 12-08 11:10 发出付款水单，按 CAD 支付），邮件同步催 Dee 今天交第二条视频审核——见 12-08 新条目，跟进视频回传（A Designer's Life 付款完成 12-08）"
+  },
+  {
+   "match": "imanelachis：Cecilia 已回复",
+   "note": "⏳ Cecilia 12/6 晚催 Imane 交片：下周是圣诞 campaign pre-launch 主推期、时间线极紧，需赶在品牌审核排期前拿到成片——继续跟紧催片（Imane 催片 12-06）"
+  },
+  {
+   "match": "imanelachis：Cecilia 已回复",
+   "note": "⏳ Cecilia 今早（12-07 10:24）再次催 Imane 回复交片进度，圣诞预审排期紧，继续跟紧（Imane 催片 12-07）"
+  },
+  {
+   "match": "imanelachis：Cecilia 已回复",
+   "note": "⏳ Imane 已回复（12-07 14:03）：包裹周五已到，她确认 12/8 拍摄、12/9–10 交 Reel，以 12-07 新条目为准（Imane 交片 12-07）"
+  },
+  {
+   "match": "wordswithruss",
+   "note": "⏳ Adam 今日再次跟进 1 月 campaign（wordswithruss）"
+  },
+  {
+   "match": "techunboxingreviews",
+   "done": true,
+   "note": "⏳ 更新版视频 draft 已到（12-06 凌晨 Anne 来信，youtu.be/iamLX2azm2g），以 12-06 新条目为准（techunboxingreviews 12-06）"
+  },
+  {
+   "match": "techunboxingreviews",
+   "note": "⏳ Team Daniel 回了个 ❤️ reaction，更新版视频仍未到（techunboxingreviews）"
+  },
+  {
+   "match": "DailyTested：样品包裹跟进中",
+   "note": "⏳ 包裹已送达，Cecilia 催今/明天交更新脚本、12/8 交首版 draft、目标 12/12 上线，对方回 ❤️（DailyTested）"
+  },
+  {
+   "match": "DailyTested：样品包裹跟进中",
+   "done": true,
+   "note": "⏳ 创作者确认戒指已收到（DailyTested 12-07 23:27），下一步等他交修改版脚本 + 12/8 首版 draft、目标 12/12 上线（DailyTested 收货确认 12-07）"
+  },
+  {
+   "match": "DailyTested：样品包裹跟进中",
+   "note": "⏳ Cecilia 今早（12-07 10:30）再催 DailyTested：查收包裹并尽快交修改版脚本，时间线紧（首版 draft 12/8、上线 12/12），继续跟紧（DailyTested 催脚本 12-07）"
+  },
+  {
+   "match": "IoT Forge 确认 Option 2",
+   "note": "⏳ 对方要求先发 sizing kit、12 月中前寄样；计划 1/6 拍摄、1/12 上线（若 12h 内反馈可提前到 1/9）（IoT Forge）"
+  },
+  {
+   "match": "Able And His Table：包裹派送异常",
+   "note": "⏳ 快递今日再次派送中；Bob 已交更新脚本、Cecilia 已把修改版发回，等他确认开拍（Able And His Table）"
+  },
+  {
+   "match": "Able And His Table：包裹派送异常",
+   "note": "⏳ Bob 确认：修改版脚本已收到，样品一到就开拍（Able And His Table 确认开拍）"
+  },
+  {
+   "match": "Able And His Table：包裹派送异常",
+   "note": "⏳ Cecilia 今早（12-07 10:52）再发 YunExpress 追踪链接问 Bob 是否收到货、状态如何，包裹仍疑似未妥投——继续盯紧，别影响开拍（Able And His Table 催件 12-07）"
+  },
+  {
+   "match": "Gyges Labs（Influenzify Media",
+   "note": "⏳ Cecilia 12-07 11:02 再催 Rihan 尽快发详细签约信息（asap），合同仍未推进——继续催办（Gyges/Influenzify 催办 12-07）"
+  },
+  {
+   "match": "Gyges Labs（Influenzify Media",
+   "note": "⏳ Rihan 12-07 11:09 已重发完整签约信息（Legal: Influenzify Media，地址 R1 Gulshan Nagar, Jogeshwari West, Mumbai 400102, India，电话 +91 7992049852，邮箱 influenzify.media@gmail.com），信息齐了——合同可起草发出（Gyges/Influenzify 信息齐 12-07）"
+  },
+  {
+   "match": "Gyges Labs（Influenzify Media",
+   "note": "⏳ Rihan 11:11 又重发一遍同样的签约信息，语气略不耐烦（'Didn't you review my previous email?'）——信息无新增，尽快把合同起草发出去，别让他第三次催（Gyges/Influenzify 二次重发 12-07）"
+  },
+  {
+   "match": "Gyges Labs（Influenzify Media",
+   "note": "⏳ Cecilia 12-07 12:01 已把合同发给 Rihan（Influenzify Media），并为重复索要信息致歉——等他签回（Gyges/Influenzify 合同已发 12-07）"
+  },
+  {
+   "match": "DailyTested（CES 2027 thread）",
+   "done": true,
+   "note": "⏳ 合同已发出（Cecilia 12-07 14:22）：请对方查收签署，戒指尺码不变无需重新寄样——等签回（DailyTested CES 合同 12-07）"
+  },
+  {
+   "match": "Maria Avezov：Ariel 已发询价",
+   "note": "⏳ 对方已报价 $1,250 打包（含 3 个月投放权），unlimited whitelisting 另加 $500，明细见新条目（Maria Avezov）"
+  },
+  {
+   "match": "Maria Avezov 报价（今晚 21:08 到）",
+   "note": "⏳ Chloe 已还价（12-07 17:53）：品牌预算紧，初始打包还 $800，并说明付费投放走 Vocci 官方账号、广告费品牌全包（Maria Avezov 还价 12-07）"
+  },
+  {
+   "match": "Maria Avezov 报价（今晚 21:08 到）",
+   "note": "⏳ Maria 反报价 $1,000（12-07 20:20 到）：愿按 $1,000 接初始打包（原报 $1,250），确认一天内出脚本、本周可拍、保 12 月上线，接的话让直接发合同——决策：接 $1,000、坚持 $800、或放弃（Maria Avezov 反报价 12-07）"
+  },
+  {
+   "match": "Astral Tech 报价（Blake）",
+   "note": "⏳ Blake 最新：费用获批即可推进，但 link in bio 两位创作者都缩到 7 天、organic usage 缩到 1 个月，催问 Vocci 审批时效（Blake/Astral Tech）"
+  },
+  {
+   "match": "Astral Tech 报价（Blake）",
+   "note": "⏳ 已回谈条款（organic 随 paid 定 1 个月、bio link 争取保 30 天），Blake 接受，但周一前必须给确定答复+两位 creator 合同，等 Vocci 审批别拖过周一（Blake/Astral Tech 周一死线）"
+  },
+  {
+   "match": "Astral Tech 报价（Blake）",
+   "note": "⏳ 还价口径：TA Tech Tips $5,500 + Astral Tech $2,500（合计 $8,000），Blake 已带去找创作者，等 Vocci 周一审批（Blake/Astral Tech 还价）"
+  },
+  {
+   "match": "Astral Tech 报价（Blake）",
+   "note": "⏳ Chloe 二次还价（12-05 22:21）：品牌预算收紧，ta.techtips 砍掉 TikTok/YT Shorts 跨发只做 IG、压到 $3,000；astraltechs 压到 $2,000（合计 $5,000），等 Blake 回应（Blake/Astral Tech 还价 12-05）"
+  },
+  {
+   "match": "Astral Tech 报价（Blake）",
+   "note": "⏳ Mailsuite 12-06 晚提醒：发给 Blake 等 3 人的二次还价邮件尚未被打开，周一死线（确定答复+两位 creator 合同）在即——明早若仍未开信，换渠道触达 Blake（Blake/Astral Tech 未开信）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ 对方确认用 email 沟通即可，再次催发合同（Naseem Speach）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ 对方接受 Plaud vs Vocci dedicated 对比视频方向（客观中立、不踩竞品、自然突出 Vocci Ring 优势）——合同发出后同步对比视频 brief（Naseem Speach 对比方向）"
+  },
+  {
+   "match": "asherintech",
+   "note": "⏳ 对方回 'Great, thank you!' 确认转交；Chloe 已承诺跟进 Link 的 BodyPark 细节，待落实（asherintech）"
+  },
+  {
+   "match": "cross.novia（Abby",
+   "note": "⏳ Cameron 12/4 二次催问 $8,000 报价进展（Happy Friday! Any movement on this?），CC Zoe/Ariel/Cecilia，等报价口径（cross.novia）"
+  },
+  {
+   "match": "NFT TIGERS SPOTON｜接受 $3,500",
+   "note": "⏳ 已按二搭新口径 $1,000 成交（对比长视频 + 1 个月投放权），以 12-05 新条目为准（NFT TIGERS）"
+  },
+  {
+   "match": "JuanBagnell",
+   "note": "⏳ 三位创作者全部确认接受报价，明细转 12-05 新条目（JuanBagnell）"
+  },
+  {
+   "match": "Bane Tech（Josh Bane）",
+   "done": true,
+   "note": "⏳ Chloe 已婉拒：品牌不接受预付款，本次不推进（Bane Tech）"
+  },
+  {
+   "match": "Bane Tech（Josh Bane）",
+   "note": "⏳ 对方被婉拒后主动回来让步（12-08 04:50）：取消预付、降报 $750 后付款——见 12-08 新条目，待你定口径（Bane Tech 复活 12-08）"
+  },
+  {
+   "match": "Will Hall",
+   "done": true,
+   "note": "⏳ 对方 12/4 晚致歉退出：最后 YouTube slot 被其他品牌占掉，合作告吹（我方已发 $1,500 成交确认在前），名单标失效（Will Hall 退出）"
+  },
+  {
+   "match": "wearetheizzys",
+   "note": "⏳ Chloe 已回复（12-04 晚）：再向品牌团队推进敲定，finalize 后发合同/brief（wearetheizzys）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ Chloe 已回复（12-04 晚）：提交品牌最终审批，并提议 Plaud vs Vocci dedicated 对比视频方向，等对方回应（Naseem Speach 12-05）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ 对方确认接受 Plaud vs Vocci dedicated 对比视频方向（客观中立、不踩竞品、自然突出 Vocci Ring 优势）——合同发出后同步对比视频 brief（Naseem Speach 对比方向）"
+  },
+  {
+   "match": "Nikias Molina：接受 $4,000",
+   "done": true,
+   "note": "⏳ 双方已确认最终条款（Yama 12/5 回信 all looks good），明细转 12-05 新条目（Nikias Molina 12-05）"
+  },
+  {
+   "match": "Kalman Dong：包裹已到",
+   "note": "⏳ Kalman 已交更新脚本（12/5 上午到，含 Vocci Desktop 演示），首版 draft 仍按 12/8，以 12-05 新条目为准（Kalman Dong 12-05）"
+  },
+  {
+   "match": "deskculture（Denis）",
+   "note": "⏳ Chloe 已回复（12-04 晚）：会向品牌争取 €300 包（含 1 个月投放权），有进展再同步（deskculture）"
+  },
+  {
+   "match": "deskculture（Denis）",
+   "done": true,
+   "note": "⏳ Chloe 已发最终成交确认（12-05 18:03）：€300 = IG Reel + TikTok/YT Shorts 跨发 + bio link 30 天 + organic + 1 个月付费投放权，等对方确认后推进合同与寄样（deskculture 成交）"
+  },
+  {
+   "match": "IoT Forge 确认 Option 2",
+   "note": "⏳ Chloe 已还价（12-04 晚）：Slot 1 integration 压到 $1,000、投放权缩到 1 个月、戒指送对方自留，等回应（IoT Forge 还价）"
+  },
+  {
+   "match": "IoT Forge 确认 Option 2",
+   "note": "⏳ 对方还价（12/5 中午到）：$1,200 含 1 个月投放权，或 $1,000 纯 organic 无投放权，明细见 12-05 新条目（IoT Forge 还价 12-05）"
+  },
+  {
+   "match": "Spencer Scott Pugh｜comparative",
+   "note": "⏳ Chloe 已回复（12-04 晚）：提议二搭 Stream vs Vocci 对比视频，Stream 样品 US 8 拍完退回、运费我方出，等报价（Spencer Scott Pugh 二搭）"
+  },
+  {
+   "match": "Tool Review（Farhan Sheikh）",
+   "done": true,
+   "note": "⏳ 修改版脚本已到（12/5 Farhan 回信），他随后发视频 draft——以 12-05 新条目为准（Farhan Sheikh 12-05）"
+  },
+  {
+   "match": "Michael Tobin V3：先回",
+   "note": "⏳ Mailsuite 提醒：发给 Ori 的「内部审核中」邮件尚未被打开，确认送达或换渠道触达（Michael Tobin）"
+  },
+  {
+   "match": "Michael Tobin V3：先回",
+   "note": "⏳ Mailsuite 二次提醒（12/5）：邮件仍未被 Ori 打开，建议换渠道直接触达（短信/电话/备用邮箱）（Michael Tobin 二次提醒）"
+  },
+  {
+   "match": "Michael Tobin V3：先回",
+   "note": "⏳ Mailsuite 三次提醒（12/6）：发给 Ori 的邮件仍未被打开，尽快换渠道触达，别卡在审稿确认上（Michael Tobin 三次提醒）"
+  },
+  {
+   "match": "Maria Avezov 报价（今晚 21:08 到）",
+   "done": true,
+   "note": "⏳ 已定口径（12-07 20:24）：接受 Maria $1,000 反报价，提交品牌审批（Maria Avezov 接受 12-07）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ Chloe 还价（12-07 20:21）：Q4 合作多、预算紧，请 Naseem 以 $1,200 成交（原接受 $1,500），等对方回复（Naseem Speach 还价 12-07）"
+  },
+  {
+   "match": "新回复待读",
+   "note": "⏳ Chloe 已跟进 Silenced Tech（12-07 19:44）：催问 1 月排期更新，等回复（Silenced Tech 12-07）"
+  },
+  {
+   "match": "Naseem Speach：确认接受",
+   "note": "⏳ 价已谈到 $1,200（Naseem 12-07 23:45 接受，原 $1,500），但卡在付款条款：他先要 upfront、又改口问 50% 过审 + 50% 上线后 7 天，Chloe 两度回复（22:51 / 22:59）坚持标准 50/50（draft 过审 50% + 上线后 30 天内 50%）、无 upfront——等他接受条款后出合同（Naseem 付款条款 12-07）"
+  },
+  {
+   "match": "Michael Tobin V3：先回",
+   "note": "⏳ Chloe 已直接催 Michael 本人（12-07 23:50）：请尽快交视频 draft 保 launch 排期，等回复（Michael Tobin 催片 12-07）"
+  }
  ],
  "2026-12-05": [
-  {"match":"Kit Betts-Masters 终版视频已到", "done":true, "note":"⏳ Cecilia 已审片回复（12-06 23:28）：整体很好，唯一问题是 Vocci 发音错误，已附正确发音请 Kit 修改；Kit 有 slot 可上线，等修改版回来确认即放行（Kit Betts-Masters 发音）"},
-  {"match":"Kit Betts-Masters 终版视频已到", "note":"⏳ 修改版已回（12-07 凌晨 Kit 来信）：发音已修正，新链接 youtu.be/6DgDj1jk9GY，下个 slot 周二 15:00 UK，审新版确认即放行，以 12-07 新条目为准（Kit Betts-Masters 12-07）"},
-  {"match":"cross.novia（Cameron）", "note":"⏳ Chloe 已读 Cameron 12/2 来信（12-07 凌晨标记已读）：$8,000 报价的预算决策仍待你定（cross.novia 已读）"},
-  {"match":"jerw.in（Jerwin）：合同署名写错人", "note":"⏳ Jerwin 12/6 中午把原信重发了一遍催办：更正合同仍未收到，他要求 12/11 前收到戒指（收到后 7 天交首版 draft、目标 12/20 上线），死线临近——今天务必重发更正合同并确认寄样时效（jerw.in 12-06 催办）"},
-  {"match":"jerw.in（Jerwin）：合同署名写错人", "note":"⏳ Cecilia 已按正确名字（Jerwin Parker Roberto）重发更正合同（12-07 10:59），等他签回；寄样仍要赶在 12/11 前到才能保 12/20 上线（jerw.in 合同重发 12-07）"},
-  {"match":"jerw.in（Jerwin）：合同署名写错人", "note":"⏳ Jerwin 已签回更正合同（12-07 14:22），同时提 5 个条款确认问题（币种与手续费 / revision 上限 / 投放授权起算 / 寄样 tracking / 戒指归属），以 12-07 新条目为准（jerw.in 签回 12-07）"},
-  {"match":"Mr Brozky", "note":"⏳ 重发再次退信：12/5 00:41 重发到同一邮箱 partnerships@mrbrozky.dev，随即收到 bounce——该邮箱仍无效，需另找联系方式（社媒私信/官网表单）（Mr Brozky 12-05）"},
-  {"match":"lukemiani", "note":"⏳ Chloe 已回复 Shane（12-05 凌晨）：继续催视频标题和 raw files（lukemiani 12-05）"},
-  {"match":"lukemiani", "note":"⏳ Chloe 已读 Shane 12/4 来信（12-07 凌晨标记已读）：视频标题与 raw files 仍未交，继续催（lukemiani 已读）"},
-  {"match":"wearetheizzys", "note":"⏳ Kristal 12/4 晚回信「excited to get started」，坐等 next steps——合同/brief/寄样安排仍欠着，别拖过周末（wearetheizzys 12-05）"},
-  {"match":"Will Hall", "note":"⏳ Chloe 已回复（12-05 17:20）：感谢告知，最后追问 1 月是否有 mid-roll integration 空位，等对方回应（Will Hall 1 月机会）"},
-  {"match":"Nikias Molina（YCA Yama）", "note":"⏳ Chloe 已发最终条款确认邮件（12-05 17:16）：$4,000 = CES 短视频包（IG/TT/YT Shorts）+ bio link 30 天 + organic + 1 个月付费投放权，预计上线 1/6–1/9，EDC 内容方向，等对方确认后出合同（Nikias Molina 条款确认）"},
-  {"match":"Nikias Molina（YCA Yama）", "note":"⏳ Cecilia 12-07 11:06 催 Yama 尽快发签约信息（合同起草用，含戒指尺码），等 Yama 回复后推进合同（Nikias Molina 催信息 12-07）"},
-  {"match":"JuanBagnell", "note":"⏳ Chloe 已回复 Chris（12-05 21:57）：三位创作者报价包已提交品牌审批；顺带问 Drew Kersten 是否计划 CES 长视频，可谈 60-90s 前 3 分钟 mid-roll 或 ≥90s EDC 软性植入，等 Chris 回复与品牌审批（JuanBagnell 12-05 回复）"},
-  {"match":"Kalman Dong：更新脚本今早已到", "done":true, "note":"⏳ Cecilia 已批准脚本放行开拍（12/6 23:45），Kalman 首版 draft 12/8 交、目标 12/11 上线，等 draft（Kalman Dong 开拍）"},
-  {"match":"Kalman Dong：更新脚本今早已到", "note":"⏳ Cecilia 今早（12-07 10:24）再催 Kalman 尽快交片：下周是圣诞 pre-launch 主推期、品牌审核排期紧，原 12/8 draft 能早就早（Kalman 催片 12-07）"},
-  {"match":"Tool Review（Farhan Sheikh）：修改版脚本已到", "done":true, "note":"⏳ Cecilia 已批准脚本放行开拍（12/6 23:46），等 Farhan 按脚本发视频 draft（Farhan Sheikh 开拍）"},
-  {"match":"Tool Review（Farhan Sheikh）：修改版脚本已到", "note":"⏳ Mailsuite 提醒（12-07 上午）：Tool Review 线程里 6 天前发出的邮件被打开，Farhan 可能在准备交 draft——继续等，暂无动作（Tool Review 开信 12-07）"},
-  {"match":"TechMagnet（Thomas）", "note":"⏳ Chloe 已读 Thomas 12/2 来信（12-06 上午标记已读）：对方愿意二搭但两枚样品都不在手上，寄样决策仍待你定（TechMagnet 已读）"},
-  {"match":"IoT Forge 还价回来", "done":true, "note":"⏳ Chloe 已回复（12-07 16:24）：两档方案（$1,200 含 1 个月投放权 / $1,000 纯 organic）提交品牌团队审批，有结果即回，等品牌审批（IoT Forge 12-07）"},
-  {"match":"lukemiani：Shane 再致歉", "note":"⏳ Chloe 已回复 Shane（12-07 16:23）：致谢并请继续催 Luke 尽快交齐视频标题与 raw files，继续等（lukemiani 12-07）"},
-  {"match":"NewMan DIY 二搭成交", "note":"⏳ Chloe 已回复（12-07 16:59）：请对方把视频控制在 4–5 分钟，确认后立即提交品牌团队审核，等对方确认（NewMan DIY 时长 12-07）"},
-  {"match":"NewMan DIY 二搭成交", "done":true, "note":"⏳ NewMan 已确认视频 4+ 分钟可行（12-08 03:13），二搭条件全部对齐——提交品牌审批，批后推进合同 + 寄 Stream 样品（US 8，拍完退回）（NewMan DIY 确认 12-08）"},
-  {"match":"Daniel Romero 二搭还价", "done":true, "note":"⏳ Chloe 已还价（12-07 17:13）：$1,800 做 7 分钟以内对比视频（对方报 $2,000 all-in <5 分钟），打二搭感情牌请对方让价，等回复（Daniel Romero 还价 12-07）"},
-  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chloe 已回 Chino（12-07 下午）：$1,000 套餐提交品牌团队审批，批后即回，并请对方后续回信 CC Ariel/Cecilia；Chino 确认收到、配合 CC。等品牌审批 + 安排寄 Stream 样品（US 8）（NFT TIGERS 送审 12-07）"},
-  {"match":"NFT TIGERS SPOTON 二搭成交", "note":"⏳ Chino 再确认（12-07 19:23）：期待品牌审批结果，后续邮件会 CC Ariel 和 Cecilia（NFT TIGERS 确认 12-07）"},
-  {"match":"TechMagnet（Thomas）", "done":true, "note":"⏳ Chloe 已回 Thomas（12-07 18:03）：本次先不推进、保持联系后续再看机会，寄样暂缓，事项关闭（TechMagnet 关闭 12-07）"},
-  {"match":"Will Hall 合作告吹", "note":"⏳ Chloe 再次跟进（12-07 19:43）：已向品牌同步 Will 12 月无档，品牌仍期待合作，问 Will 1 月–2 月初档期，等回复（Will Hall 再跟 12-07）"},
-  {"match":"Will Hall 合作告吹", "done":true, "note":"⏳ 彻底关闭：经纪公司 Cynthia Lee 12-08 03:08 回复 Will 决定 pass，1 月追问也无果——见 12-08 归档条目，名单标失效（Will Hall 关闭 12-08）"},
-  {"match":"报价评估 ×1（待你定口径）", "done":true, "note":"⏳ 已定口径（12-07 20:24）：接受 Maria $1,000 反报价，提交品牌团队审批，批后即回（Maria Avezov 定口径 12-07）"},
-  {"match":"Maria Avezov｜打包 $1,250", "note":"⏳ 成交推进：Chloe 接受 $1,000 反报价（12-07 20:24），已提交品牌审批（Maria Avezov $1,000 12-07）"},
-  {"match":"thelizjune（Logan / A-List）", "note":"⏳ Logan 自动回复 OOO 至周二 12/8（12-07 22:57）：急事联系 Isadora@a-lsitme.com 并 CC Logan（注意他写的是 a-lsitme.com，疑似 a-listme.com 笔误，回信前核实）——$2,000 上下这档决策的回复最早等周二，不急就等 Logan 返岗（thelizjune OOO 12-07）"},
-  {"match":"cross.novia（Cameron）", "note":"⏳ Cameron 摊底价（12-08 02:17）：全案最低 $5,000，$3,000 + 砍跨发的提议未接——见 12-08 新条目，待你定口径（cross.novia 底价 12-08）"},
-  {"match":"cross.novia（Cameron）", "note":"⏳ $3,000 还价被挡回来（Cameron 12-07 23:35：'very low, how close to 8K can we get?'）：Chloe 已回（23:39）提议砍 TikTok/YT Shorts 跨发、只做主帖来缩价差，等 Cameron 答复再定下一步（cross.novia 还价 12-07）"},
-  {"match":"thelizjune（Logan / A-List）", "done":true, "note":"⏳ Chloe 已婉拒（12-07 22:56）：$2,200 超当前预算，本次不合作、保留未来机会——发出的拒信触发 Logan OOO 自动回复（至周二 12/8），事项关闭（thelizjune 婉拒 12-07）"},
-  {"match":"lukemiani：Shane 再致歉", "note":"⏳ Chloe 再催 Shane（12-07 23:58）：拖得太久，请推动尽快收尾（视频标题 + raw files 仍未齐）（lukemiani 再催 12-07）"}
-  ]
+  {
+   "match": "Kit Betts-Masters 终版视频已到",
+   "done": true,
+   "note": "⏳ Cecilia 已审片回复（12-06 23:28）：整体很好，唯一问题是 Vocci 发音错误，已附正确发音请 Kit 修改；Kit 有 slot 可上线，等修改版回来确认即放行（Kit Betts-Masters 发音）"
+  },
+  {
+   "match": "Kit Betts-Masters 终版视频已到",
+   "note": "⏳ 修改版已回（12-07 凌晨 Kit 来信）：发音已修正，新链接 youtu.be/6DgDj1jk9GY，下个 slot 周二 15:00 UK，审新版确认即放行，以 12-07 新条目为准（Kit Betts-Masters 12-07）"
+  },
+  {
+   "match": "cross.novia（Cameron）",
+   "note": "⏳ Chloe 已读 Cameron 12/2 来信（12-07 凌晨标记已读）：$8,000 报价的预算决策仍待你定（cross.novia 已读）"
+  },
+  {
+   "match": "jerw.in（Jerwin）：合同署名写错人",
+   "note": "⏳ Jerwin 12/6 中午把原信重发了一遍催办：更正合同仍未收到，他要求 12/11 前收到戒指（收到后 7 天交首版 draft、目标 12/20 上线），死线临近——今天务必重发更正合同并确认寄样时效（jerw.in 12-06 催办）"
+  },
+  {
+   "match": "jerw.in（Jerwin）：合同署名写错人",
+   "note": "⏳ Cecilia 已按正确名字（Jerwin Parker Roberto）重发更正合同（12-07 10:59），等他签回；寄样仍要赶在 12/11 前到才能保 12/20 上线（jerw.in 合同重发 12-07）"
+  },
+  {
+   "match": "jerw.in（Jerwin）：合同署名写错人",
+   "note": "⏳ Jerwin 已签回更正合同（12-07 14:22），同时提 5 个条款确认问题（币种与手续费 / revision 上限 / 投放授权起算 / 寄样 tracking / 戒指归属），以 12-07 新条目为准（jerw.in 签回 12-07）"
+  },
+  {
+   "match": "Mr Brozky",
+   "note": "⏳ 重发再次退信：12/5 00:41 重发到同一邮箱 partnerships@mrbrozky.dev，随即收到 bounce——该邮箱仍无效，需另找联系方式（社媒私信/官网表单）（Mr Brozky 12-05）"
+  },
+  {
+   "match": "lukemiani",
+   "note": "⏳ Chloe 已回复 Shane（12-05 凌晨）：继续催视频标题和 raw files（lukemiani 12-05）"
+  },
+  {
+   "match": "lukemiani",
+   "note": "⏳ Chloe 已读 Shane 12/4 来信（12-07 凌晨标记已读）：视频标题与 raw files 仍未交，继续催（lukemiani 已读）"
+  },
+  {
+   "match": "wearetheizzys",
+   "note": "⏳ Kristal 12/4 晚回信「excited to get started」，坐等 next steps——合同/brief/寄样安排仍欠着，别拖过周末（wearetheizzys 12-05）"
+  },
+  {
+   "match": "Will Hall",
+   "note": "⏳ Chloe 已回复（12-05 17:20）：感谢告知，最后追问 1 月是否有 mid-roll integration 空位，等对方回应（Will Hall 1 月机会）"
+  },
+  {
+   "match": "Nikias Molina（YCA Yama）",
+   "note": "⏳ Chloe 已发最终条款确认邮件（12-05 17:16）：$4,000 = CES 短视频包（IG/TT/YT Shorts）+ bio link 30 天 + organic + 1 个月付费投放权，预计上线 1/6–1/9，EDC 内容方向，等对方确认后出合同（Nikias Molina 条款确认）"
+  },
+  {
+   "match": "Nikias Molina（YCA Yama）",
+   "note": "⏳ Cecilia 12-07 11:06 催 Yama 尽快发签约信息（合同起草用，含戒指尺码），等 Yama 回复后推进合同（Nikias Molina 催信息 12-07）"
+  },
+  {
+   "match": "JuanBagnell",
+   "note": "⏳ Chloe 已回复 Chris（12-05 21:57）：三位创作者报价包已提交品牌审批；顺带问 Drew Kersten 是否计划 CES 长视频，可谈 60-90s 前 3 分钟 mid-roll 或 ≥90s EDC 软性植入，等 Chris 回复与品牌审批（JuanBagnell 12-05 回复）"
+  },
+  {
+   "match": "Kalman Dong：更新脚本今早已到",
+   "done": true,
+   "note": "⏳ Cecilia 已批准脚本放行开拍（12/6 23:45），Kalman 首版 draft 12/8 交、目标 12/11 上线，等 draft（Kalman Dong 开拍）"
+  },
+  {
+   "match": "Kalman Dong：更新脚本今早已到",
+   "note": "⏳ Cecilia 今早（12-07 10:24）再催 Kalman 尽快交片：下周是圣诞 pre-launch 主推期、品牌审核排期紧，原 12/8 draft 能早就早（Kalman 催片 12-07）"
+  },
+  {
+   "match": "Tool Review（Farhan Sheikh）：修改版脚本已到",
+   "done": true,
+   "note": "⏳ Cecilia 已批准脚本放行开拍（12/6 23:46），等 Farhan 按脚本发视频 draft（Farhan Sheikh 开拍）"
+  },
+  {
+   "match": "Tool Review（Farhan Sheikh）：修改版脚本已到",
+   "note": "⏳ Mailsuite 提醒（12-07 上午）：Tool Review 线程里 6 天前发出的邮件被打开，Farhan 可能在准备交 draft——继续等，暂无动作（Tool Review 开信 12-07）"
+  },
+  {
+   "match": "TechMagnet（Thomas）",
+   "note": "⏳ Chloe 已读 Thomas 12/2 来信（12-06 上午标记已读）：对方愿意二搭但两枚样品都不在手上，寄样决策仍待你定（TechMagnet 已读）"
+  },
+  {
+   "match": "IoT Forge 还价回来",
+   "done": true,
+   "note": "⏳ Chloe 已回复（12-07 16:24）：两档方案（$1,200 含 1 个月投放权 / $1,000 纯 organic）提交品牌团队审批，有结果即回，等品牌审批（IoT Forge 12-07）"
+  },
+  {
+   "match": "lukemiani：Shane 再致歉",
+   "note": "⏳ Chloe 已回复 Shane（12-07 16:23）：致谢并请继续催 Luke 尽快交齐视频标题与 raw files，继续等（lukemiani 12-07）"
+  },
+  {
+   "match": "NewMan DIY 二搭成交",
+   "note": "⏳ Chloe 已回复（12-07 16:59）：请对方把视频控制在 4–5 分钟，确认后立即提交品牌团队审核，等对方确认（NewMan DIY 时长 12-07）"
+  },
+  {
+   "match": "NewMan DIY 二搭成交",
+   "done": true,
+   "note": "⏳ NewMan 已确认视频 4+ 分钟可行（12-08 03:13），二搭条件全部对齐——提交品牌审批，批后推进合同 + 寄 Stream 样品（US 8，拍完退回）（NewMan DIY 确认 12-08）"
+  },
+  {
+   "match": "Daniel Romero 二搭还价",
+   "done": true,
+   "note": "⏳ Chloe 已还价（12-07 17:13）：$1,800 做 7 分钟以内对比视频（对方报 $2,000 all-in <5 分钟），打二搭感情牌请对方让价，等回复（Daniel Romero 还价 12-07）"
+  },
+  {
+   "match": "NFT TIGERS SPOTON 二搭成交",
+   "note": "⏳ Chloe 已回 Chino（12-07 下午）：$1,000 套餐提交品牌团队审批，批后即回，并请对方后续回信 CC Ariel/Cecilia；Chino 确认收到、配合 CC。等品牌审批 + 安排寄 Stream 样品（US 8）（NFT TIGERS 送审 12-07）"
+  },
+  {
+   "match": "NFT TIGERS SPOTON 二搭成交",
+   "note": "⏳ Chino 再确认（12-07 19:23）：期待品牌审批结果，后续邮件会 CC Ariel 和 Cecilia（NFT TIGERS 确认 12-07）"
+  },
+  {
+   "match": "TechMagnet（Thomas）",
+   "done": true,
+   "note": "⏳ Chloe 已回 Thomas（12-07 18:03）：本次先不推进、保持联系后续再看机会，寄样暂缓，事项关闭（TechMagnet 关闭 12-07）"
+  },
+  {
+   "match": "Will Hall 合作告吹",
+   "note": "⏳ Chloe 再次跟进（12-07 19:43）：已向品牌同步 Will 12 月无档，品牌仍期待合作，问 Will 1 月–2 月初档期，等回复（Will Hall 再跟 12-07）"
+  },
+  {
+   "match": "Will Hall 合作告吹",
+   "done": true,
+   "note": "⏳ 彻底关闭：经纪公司 Cynthia Lee 12-08 03:08 回复 Will 决定 pass，1 月追问也无果——见 12-08 归档条目，名单标失效（Will Hall 关闭 12-08）"
+  },
+  {
+   "match": "报价评估 ×1（待你定口径）",
+   "done": true,
+   "note": "⏳ 已定口径（12-07 20:24）：接受 Maria $1,000 反报价，提交品牌团队审批，批后即回（Maria Avezov 定口径 12-07）"
+  },
+  {
+   "match": "Maria Avezov｜打包 $1,250",
+   "note": "⏳ 成交推进：Chloe 接受 $1,000 反报价（12-07 20:24），已提交品牌审批（Maria Avezov $1,000 12-07）"
+  },
+  {
+   "match": "thelizjune（Logan / A-List）",
+   "note": "⏳ Logan 自动回复 OOO 至周二 12/8（12-07 22:57）：急事联系 Isadora@a-lsitme.com 并 CC Logan（注意他写的是 a-lsitme.com，疑似 a-listme.com 笔误，回信前核实）——$2,000 上下这档决策的回复最早等周二，不急就等 Logan 返岗（thelizjune OOO 12-07）"
+  },
+  {
+   "match": "cross.novia（Cameron）",
+   "note": "⏳ Cameron 摊底价（12-08 02:17）：全案最低 $5,000，$3,000 + 砍跨发的提议未接——见 12-08 新条目，待你定口径（cross.novia 底价 12-08）"
+  },
+  {
+   "match": "cross.novia（Cameron）",
+   "note": "⏳ $3,000 还价被挡回来（Cameron 12-07 23:35：'very low, how close to 8K can we get?'）：Chloe 已回（23:39）提议砍 TikTok/YT Shorts 跨发、只做主帖来缩价差，等 Cameron 答复再定下一步（cross.novia 还价 12-07）"
+  },
+  {
+   "match": "thelizjune（Logan / A-List）",
+   "done": true,
+   "note": "⏳ Chloe 已婉拒（12-07 22:56）：$2,200 超当前预算，本次不合作、保留未来机会——发出的拒信触发 Logan OOO 自动回复（至周二 12/8），事项关闭（thelizjune 婉拒 12-07）"
+  },
+  {
+   "match": "lukemiani：Shane 再致歉",
+   "note": "⏳ Chloe 再催 Shane（12-07 23:58）：拖得太久，请推动尽快收尾（视频标题 + raw files 仍未齐）（lukemiani 再催 12-07）"
+  }
+ ]
 };
 const ARCHIVE = {};
 
