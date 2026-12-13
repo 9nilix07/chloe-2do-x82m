@@ -101,8 +101,27 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 158;
+const AVERSION = 159;
 const SEED = {
+ "2026-12-13": {
+  "dex": [
+   "🔴 Nikias Molina 合同仍卡：Ivana 要的 clean copy（含已批准 redlines）截至今早仍未发出、对方无新邮件——周末不催，周一上班第一件事核对 redline 记录重发，签约和寄样都卡在这（Nikias clean copy 12-13）",
+   "🔴 DailyTested 创作者自己改了 hook 并来信逐条解释（12-12）：原脚本会议 hook 他没有团队不适用、「desk fan」玩笑删掉（觉得不好笑会显尴尬）——今天给准话：接受他的改动版还是坚持原 hook，别让他干等（DailyTested hook 12-13）",
+   "sammymans_（Samuel）：日程满接不了当前档期，主动提议 2 月再谈（仍有兴趣）——决策：留 2 月重启名单，还是放弃归档（sammymans_ 2月 12-13）",
+   "Andrea Mosca：12 月没空（回 Cecilia 12-12 早）——归档，1 月再跟（Andrea Mosca 12-13）",
+   "DailyTested CES 线致谢 + 表态：CES 和 dedicated review 后续都可再接——知会，记入 Q1 再合作名单（DailyTested 致谢 12-13）"
+  ],
+  "muzim": [
+   "🔴 techunboxingreviews（Anne）：更新版视频已到（12-12 午，youtu.be/i_ip8csmDU0）请 review——今天审片回反馈，这条线已经拖过一轮，别再隔夜（techunboxingreviews V2 12-13）",
+   "🔴 Terry Warfield：承诺最迟昨天（12-12）交 V1，至今未到——今天催一次，要确切交付时间（Terry 催 V1 12-13）",
+   "🔴 Spencer Scott Pugh 改期决策仍挂：他提议 V2 脚本 12/14、draft 12/21、上线 1/5，在等准话——周末定口径，最迟周一回他（Spencer 待决 12-13）",
+   "✅ TechlnBlack（Tad）：设备已到、已开拍（12-13 凌晨来信）——知会 Linccy，等初稿（TechlnBlack 开拍 12-13）"
+  ],
+  "other": [
+   "Looki × teamkozen（Hanna）：商业使用权条款已 align，协议 + brief + next steps 仍未发——最迟周一发出锁定（Looki/Hanna 跟进 12-13）",
+   "Rich Pink × PLAUD（Mark Walker）：$5,000 被拒的决策仍挂（他们报 $10,000）——正式放弃还是提价再谈，周一前定（Rich Pink 待决 12-13）"
+  ]
+ },
  "2026-12-12": {
   "dex": [
    "🔴 报价评估 ×6（Dane McBeth $8,000 / Daniel Atitienei 两档 / gnani.dev 还价 $2,000 / erhatheexplorer 付费权 / Bitner Built CES / TechlnBlack 报 Vocci，均待你定口径）",
@@ -462,6 +481,28 @@ const SEED = {
  }
 };
 const UPDATES = {
+ "2026-12-12": [
+  {
+   "match": "Terry V1 12-12",
+   "note": "⏳ 截至 12-13 早 V1 仍未到——见 12-13 条目，今天催他要确切交付时间（Terry V1 未到 12-13）"
+  },
+  {
+   "match": "Nikias 合同 12-12",
+   "note": "⏳ 截至 12-13 早 YCA 无新邮件，clean copy 仍未发——周末不催，周一第一件事处理（Nikias clean copy 12-13）"
+  },
+  {
+   "match": "Spencer 改期 12-12",
+   "note": "⏳ 截至 12-13 早决策未出、Spencer 在等准话——最迟周一回（Spencer 待决 12-13）"
+  },
+  {
+   "match": "Kofi outline 12-12",
+   "note": "⏳ 截至 12-13 早 outline 反馈未回——周末抽空审，周一前给他（Kofi 待审 12-13）"
+  },
+  {
+   "match": "PhotoJoseph outline 12-12",
+   "note": "⏳ 截至 12-13 早 outline 与黄色高亮问题未回——与 Kofi 一起安排审稿（PhotoJoseph 待审 12-13）"
+  }
+ ],
  "2026-12-11": [
   {
    "match": "theneurodiversitymom 降价 12-11",
@@ -1002,6 +1043,10 @@ const UPDATES = {
   }
  ],
  "2026-12-06": [
+  {
+   "match": "techunboxingreviews",
+   "note": "⏳ 更新版视频已到（Anne 12-12 午，youtu.be/i_ip8csmDU0）——见 12-13 条目，今天审片回反馈（techunboxingreviews V2 12-13）"
+  },
   {
    "match": "deskculture（Denis，斯洛文尼亚）接受 €300",
    "done": true,
