@@ -101,8 +101,23 @@ const SECTIONS = [
   {key:"other",  label:"其他"}
 ];
 const LSKEY = "chloe2do.v1";
-const AVERSION = 159;
+const AVERSION = 160;
 const SEED = {
+ "2026-12-14": {
+  "dex": [
+   "🔴 Daniel Romero $2,000 成交确认：「that all looks good, go ahead and submit to the brand team」（comparative video 7 分钟内 + 1 个月投放权）——提交品牌审批，批后出合同（Daniel Romero 成交 12-14）",
+   "🔴 deskculture（Denis）3 个视频脚本已到（12-13 下午，Google Doc 链接）——今天审脚本回反馈（deskculture 脚本 12-14）",
+   "✅ Able And His Table（Bob）：明天开拍、draft 本周交；戒指物流显示签收但实未收到（在跟 Evri/support），先用朋友的拍——知会，盯本周 draft（Bob 开拍 12-14）",
+   "Jerwin（jerw.in）：确认只做 script 1，其余版本已从 Notion 撤下，等品牌反馈后做最终调整；戒指已寄出（Order #5579）——品牌反馈一到即转他（Jerwin 等反馈 12-14）",
+   "DailyTested：我方修改反馈已转给创作者（12-13 下午），等他回复——hook 口径决策仍挂（见 12-13 条目）（DailyTested 转达 12-14）"
+  ],
+  "muzim": [
+   "🔴 Terry Warfield V1 draft 已到（12-12 晚，youtu.be 链接）——今天审片回反馈，这条线已催过一轮别再隔夜（Terry V1 到 12-14）"
+  ],
+  "other": [
+   "🔴 ekaterine eke 催付款（12-13 深夜）：问款什么时候能打出，线程主题只有「Collaboration」——先核对是哪条合作线、付款走到哪一步，今天回一句进度（ekaterine 催款 12-14）"
+  ]
+ },
  "2026-12-13": {
   "dex": [
    "🔴 Nikias Molina 合同仍卡：Ivana 要的 clean copy（含已批准 redlines）截至今早仍未发出、对方无新邮件——周末不催，周一上班第一件事核对 redline 记录重发，签约和寄样都卡在这（Nikias clean copy 12-13）",
@@ -481,6 +496,29 @@ const SEED = {
  }
 };
 const UPDATES = {
+ "2026-12-13": [
+  {
+   "match": "Nikias clean copy 12-13",
+   "note": "⏳ 截至 12-14 早 YCA 仍无新邮件，clean copy 还是欠着——今天上班第一件事核对 redline 记录重发（Nikias clean copy 12-14）"
+  },
+  {
+   "match": "DailyTested hook 12-13",
+   "note": "⏳ 创作者补充解释已到（12-12：AI 生成素材非电影片段无版权问题、「三脚架入镜」台词他无法理解、Privacy Mode 功能没地方展示）；12-13 我方反馈已转创作者——hook 口径决策仍挂，今天给准话（DailyTested 口径 12-14）"
+  },
+  {
+   "match": "Terry 催 V1 12-13",
+   "done": true,
+   "note": "⏳ V1 draft 12-12 晚已到（youtu.be 链接）——见 12-14 条目，今天审片回反馈（Terry V1 到 12-14）"
+  },
+  {
+   "match": "Spencer 待决 12-13",
+   "note": "⏳ 今天 12/14 就是他承诺的 V2 脚本交付日，改期准话最迟今天给（Spencer 死线 12-14）"
+  },
+  {
+   "match": "techunboxingreviews V2 12-13",
+   "note": "⏳ 截至 12-14 早审片反馈未回——与 Terry V1 一起今天处理（techunboxingreviews 待审 12-14）"
+  }
+ ],
  "2026-12-12": [
   {
    "match": "Terry V1 12-12",
@@ -504,6 +542,15 @@ const UPDATES = {
   }
  ],
  "2026-12-11": [
+  {
+   "match": "Daniel Romero 坚持 12-11",
+   "done": true,
+   "note": "⏳ Danny 确认 $2,000 成交（12-13「go ahead and submit to the brand team」）——见 12-14 条目，提交品牌审批后出合同（Daniel Romero 成交 12-14）"
+  },
+  {
+   "match": "Kalman 回复 12-11",
+   "note": "⏳ Cecilia 12-13 晚再催修改版，要求当天交——盯 Kalman 修改版今天到货（Kalman 催办 12-14）"
+  },
   {
    "match": "theneurodiversitymom 降价 12-11",
    "done": true,
